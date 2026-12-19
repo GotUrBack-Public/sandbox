@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sandbox-data-management"
+version = "0.1.0"
+description = "Local SQLite record-management library"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+    "Private :: Do Not Upload",
+]
+
+[project.scripts]
+datalib-demo = "datalib.__main__:main"
+
+[tool.setuptools]
+packages = ["datalib"]
