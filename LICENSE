@@ -1,96 +1,1688 @@
-GotUrBack Proprietary License
-Version 1.0
+===========================================================================
+
+                      GOTURBACK PROPRIETARY LICENSE
+
+                               Version 2.0
+
+===========================================================================
 
 Copyright (c) 2026 the Owners, publishing as "GotUrBack-Public".
 All rights reserved.
 
-In short: this is not open source. You may not use, copy, modify, share or
-contribute to this project. GitHub's terms let you view it on GitHub; this
-License adds nothing to that. The terms below prevail over this summary.
+This document consists of:
 
-1. Definitions
+  Part A   English version (authoritative)
+           Chapter 1   General provisions               (§§ 1 - 4)
+           Chapter 2   Reservation of rights            (§§ 5 - 10)
+           Chapter 3   Limits set by law and by GitHub  (§§ 11 - 12)
+           Chapter 4   Text and data mining, AI         (§§ 13 - 14)
+           Chapter 5   Contributions                    (§§ 15 - 16)
+           Chapter 6   Permission                       (§§ 17 - 18)
+           Chapter 7   Warranty and liability           (§§ 19 - 20)
+           Chapter 8   Enforcement                      (§§ 21 - 23)
+           Chapter 9   Final provisions                 (§§ 24 - 28)
+           Annex A1    Overview of the reserved rights
+           Annex A2    Frequently asked questions
+           Annex A3    Machine-readable reservation
 
-"Owners" means the two individuals who jointly create and own this project
-and publish it through the GitHub account "GotUrBack-Public".
+  Part B   Deutsche Fassung (Übersetzung)
+           Kapitel 1 bis 9 (§§ 1 - 28) und Anhänge B1 bis B3
 
-"Project" means everything contained at any time in the repository
-https://github.com/GotUrBack-Public/sandbox (even if that repository is
-renamed or moved), including source code, documentation, assets, data,
-configuration and commit history, in every branch, tag and version, and
-every copy or part of any of it, wherever located. Material owned by third
-parties is not part of the Project.
 
-2. All rights reserved
+===========================================================================
+                     PART A - ENGLISH VERSION
+===========================================================================
 
-All rights in the Project belong to the Owners and are reserved worldwide.
-This License grants no right to anyone, expressly, by implication or
-otherwise. Apart from section 3, no right arises from the repository being
-public or from its description, README, topics or any other statement. Any
-reference to "education" means the Owners' own learning only.
 
-Except as sections 3, 6 and 7 provide, no one but the Owners may use, run,
-copy, download, clone, modify, build upon, distribute, publish or otherwise
-exploit the Project, in any form, for any purpose, whether commercial,
-private or educational.
+SUMMARY IN PLAIN LANGUAGE
 
-This License is a notice of rights reserved under copyright and related
-laws. It applies whether or not you accept it.
+This project is not open source and not free to use. It belongs to two
+people. Nobody else may use, run, copy, download, clone, modify, share,
+publish, sell or contribute to it, and nobody may use it for text and data
+mining or to train artificial intelligence. GitHub's own terms let other
+GitHub users view this repository and fork it on GitHub; this License adds
+nothing to that. If you are unsure whether something is allowed, it is
+not. The operative provisions below prevail over this summary.
 
-3. GitHub
 
-While the repository is public, the GitHub Terms of Service (currently
-section D) give GitHub and its affiliates the rights set out there, and give
-GitHub users a limited license to use, display, perform and fork the Project
-through the GitHub service as GitHub's functionality permits. This License
-respects those rights as far as those Terms validly require, and grants
-nothing more. Everything else stays prohibited, in particular any use
-outside the GitHub service, cloning or downloading for local use,
-modification and redistribution. A fork stays subject to this License and
-gives its holder no further right.
+---------------------------------------------------------------------------
+CHAPTER 1 - GENERAL PROVISIONS
+---------------------------------------------------------------------------
 
-4. No AI training, no text and data mining
+§ 1  Subject matter and nature of this License
 
-Except as sections 3 and 7 provide, no one may use the Project to train,
-fine-tune, evaluate or otherwise develop any artificial intelligence or
-machine-learning model, or to build any dataset for that purpose. The Owners
-expressly reserve all rights to use the Project for text and data mining,
-including under Article 4(3) of Directive (EU) 2019/790, section 44b(3) of
-the German Copyright Act (UrhG) and any similar law. The same reservation
-in machine-readable form:
+(1) This License states the terms under which the Project is published.
+    Its purpose is to make clear that all rights in the Project are
+    reserved to the Owners and that no one else receives any right to it.
+
+(2) This License is a unilateral notice of rights reserved. It is not an
+    offer to conclude a contract and does not depend on anyone accepting,
+    reading or agreeing to it. The rights reserved here exist by force of
+    law, in particular under copyright and related rights, and this
+    License only states them and makes clear that they are not waived.
+
+(3) The name "License" is used because files of this kind are customarily
+    called so. It does not mean that any license is granted. No license is
+    granted.
+
+(4) This License applies worldwide, to every copy of the Project and to
+    every part of it, however and from wherever it was obtained.
+
+
+§ 2  Definitions
+
+In this License:
+
+(1) "Owners" means the two natural persons who jointly create and own the
+    Project and publish it through the GitHub account "GotUrBack-Public",
+    acting together. "Owner" means either of them.
+
+(2) "Project" means everything that is or at any time was contained in
+    the repository https://github.com/GotUrBack-Public/sandbox, including
+    after a renaming, transfer or move of that repository, in particular:
+    (a) source code, object code and any other form of software;
+    (b) documentation, comments, text, README files and descriptions;
+    (c) images, graphics, icons, designs, audio, video and other assets;
+    (d) data, databases, configuration and build files;
+    (e) the commit history, commit messages, branches, tags, releases and
+        every version, whether past, present or future;
+    (f) the selection, arrangement and structure of all of the above; and
+    (g) every copy, excerpt, part, translation, adaptation or other
+        derivative of any of the above, wherever it is located.
+    Material whose rights belong to third parties is not part of the
+    Project; it remains under its own terms.
+
+(3) "You" means any natural or legal person other than the Owners, and
+    includes anyone acting on behalf of such a person and any software,
+    bot, crawler or automated system operated by or for such a person.
+
+(4) "Use" means any act concerning the Project, whether or not it is an
+    act reserved to the rightholder by law, in particular every act
+    listed in § 6.
+
+(5) "Written" or "in writing" means a document signed by hand or with a
+    qualified electronic signature, or a text form declaration (such as
+    an e-mail) that unambiguously identifies its sender. A message on a
+    social network, in a chat, in an issue or in a pull request comment
+    is not "in writing" for the purposes of § 17.
+
+(6) "GitHub Terms" means the GitHub Terms of Service as amended from time
+    to time, available at
+    https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+
+(7) "Text and data mining" means any automated analytical technique aimed
+    at analysing text and data in digital form in order to generate
+    information, including patterns, trends and correlations, within the
+    meaning of Article 2(2) of Directive (EU) 2019/790 and § 44b(1) of
+    the German Copyright Act (Urheberrechtsgesetz, "UrhG").
+
+(8) "AI System" means any artificial intelligence or machine-learning
+    model, system or method, including large language models, code
+    models, generative models, classifiers and embedding models, and any
+    "AI system" or "general-purpose AI model" within the meaning of
+    Regulation (EU) 2024/1689 (Artificial Intelligence Act).
+
+(9) References to statutes refer to the version in force at the relevant
+    time. References to German statutes are given for clarity; they do
+    not choose German law (see § 28).
+
+
+§ 3  The Owners and their joint ownership
+
+(1) The Project is created by the two Owners together. Where their
+    contributions cannot be exploited separately, they are joint authors
+    within the meaning of § 8 UrhG, and the rights in the Project belong
+    to them jointly.
+
+(2) Any decision about the Project, in particular any permission under
+    § 17, requires both Owners. One Owner alone cannot grant any right in
+    the Project to You.
+
+(3) Each Owner may enforce the rights in the Project alone, also on
+    behalf of the other Owner, to the extent the applicable law allows
+    (for German law see § 8(2) sentence 3 UrhG).
+
+(4) The relationship between the Owners is a matter between the Owners
+    alone. Nothing in this License restricts the Owners or creates an
+    obligation for either of them towards You.
+
+
+§ 4  Scope
+
+(1) This License covers the Project as a whole and each of its parts,
+    including parts that are added after this License was first
+    published.
+
+(2) This License also covers every copy of the Project, including forks,
+    mirrors, archives, caches, downloads, printouts and copies held in
+    memory or in a dataset, regardless of who made them or where they are
+    stored.
+
+(3) Whether a particular part of the Project is protected by copyright,
+    by another right or not at all does not affect this License to the
+    extent that a right exists; where a part is not protected, the
+    Owners nevertheless do not consent to its use.
+
+
+---------------------------------------------------------------------------
+CHAPTER 2 - RESERVATION OF RIGHTS
+---------------------------------------------------------------------------
+
+§ 5  All rights reserved
+
+(1) All rights in the Project, in particular all copyrights, rights of
+    use, related rights, database rights, rights in names and titles and
+    all other intellectual property rights, belong exclusively to the
+    Owners and are reserved worldwide.
+
+(2) No right, license, permission or consent of any kind is granted to
+    You, whether expressly, by implication, by conduct, by estoppel, by
+    exhaustion or otherwise, except to the extent stated in § 11 and
+    § 12.
+
+(3) In particular, no right of use within the meaning of § 31 UrhG is
+    granted, whether simple or exclusive, and no right arises from the
+    purpose for which the Project is published (§ 31(5) UrhG). The
+    purpose of the publication is solely to let the Owners work on the
+    Project together.
+
+
+§ 6  Prohibited acts
+
+(1) Except as stated in § 11 and § 12, You may not, for any purpose,
+    whether private, personal, educational, academic, scientific,
+    non-profit, governmental or commercial, do any of the following:
+
+    Copying and storage
+    (a) clone, download, fetch, pull, export, save, store, archive,
+        cache, mirror or otherwise reproduce the Project or any part of
+        it, in any form and on any medium (cf. § 16 and § 69c No. 1
+        UrhG);
+    (b) keep any copy of the Project or any part of it;
+    (c) print the Project or any part of it;
+
+    Execution and technical use
+    (d) run, execute, load, install, compile, build, interpret, test,
+        debug, benchmark, profile or deploy the Project or any part of
+        it;
+    (e) host the Project or any part of it, or offer it as a service,
+        product, feature or component, whether online or offline;
+    (f) use the Project or any part of it as a dependency, library,
+        module, plugin, template, starter, example or boilerplate;
+
+    Changes and derivative works
+    (g) modify, edit, adapt, translate, port, refactor, rewrite, extend,
+        shorten, transform, decompile, disassemble or reverse engineer
+        the Project or any part of it (cf. § 23 and § 69c No. 2 UrhG),
+        except as permitted by mandatory law (§ 12);
+    (h) create any derivative work, adaptation, remix, compilation or
+        collection based on or containing the Project or any part of it;
+    (i) copy, paste or quote code, text or other material from the
+        Project into any other work, code base, document or project;
+    (j) merge, combine or link the Project or any part of it with any
+        other work;
+
+    Distribution and making available
+    (k) distribute, share, publish, re-publish, upload, post, send,
+        transmit, broadcast, mirror or otherwise make available the
+        Project or any part of it, whether to the public, to a group or
+        to a single person (cf. §§ 17, 19a and § 69c Nos. 3 and 4 UrhG);
+    (l) sell, rent, lend, lease, license, sublicense, assign, pledge or
+        otherwise transfer or commercialise the Project, any part of it
+        or any right in it;
+    (m) include the Project or any part of it in any package, registry,
+        distribution, container image, archive, dataset or collection;
+
+    Data mining and AI
+    (n) carry out text and data mining on the Project (§ 13);
+    (o) use the Project for any purpose relating to an AI System (§ 14);
+
+    Notices and identity
+    (p) remove, alter, hide or obscure any copyright notice, this
+        License, author information or other information identifying
+        the Owners or the terms of use (cf. § 95c UrhG);
+    (q) claim authorship or ownership of the Project or any part of it,
+        or present it as your own work;
+    (r) state or suggest that the Owners endorse, sponsor or are
+        connected with You, your work or your product;
+
+    Circumvention and assistance
+    (s) circumvent any technical measure that protects the Project
+        (cf. § 95a UrhG);
+    (t) attempt, prepare, permit, enable, assist, induce or encourage
+        any other person to do any of the acts listed in this § 6.
+
+(2) The list in paragraph (1) is not exhaustive. Every Use not expressly
+    permitted by mandatory law or under § 11 is prohibited.
+
+(3) Each act listed in paragraph (1) is prohibited whether it concerns
+    the whole Project or only a part of it, however small, and whether it
+    is done manually or by automated means.
+
+
+§ 7  Software
+
+(1) Computer programs contained in the Project are protected as works
+    under § 2(1) No. 1 and §§ 69a et seq. UrhG and under Directive
+    2009/24/EC on the legal protection of computer programs.
+
+(2) The acts reserved to the rightholder by § 69c UrhG, namely the
+    reproduction, the translation, adaptation, arrangement and other
+    alteration, the distribution and the making available to the public,
+    are reserved to the Owners.
+
+(3) You are not a person entitled to use the computer programs within
+    the meaning of § 69d UrhG, because no right of use is granted to You.
+
+(4) Rights that § 69d(2) and (3) and § 69e UrhG give to a person entitled
+    to use a program, in particular decompilation for interoperability,
+    remain unaffected to the extent they apply to You (§ 69g(2) UrhG and
+    § 12 of this License).
+
+
+§ 8  Databases and collections
+
+(1) To the extent the Project or any part of it is a database or
+    collection, the Owners reserve all rights of the maker of a database
+    (§§ 87a et seq. UrhG; Directive 96/9/EC) and all rights in the
+    selection and arrangement (§ 4 UrhG).
+
+(2) You may not extract or re-utilise the whole or a substantial part of
+    any such database, and may not repeatedly and systematically extract
+    or re-utilise insubstantial parts of it.
+
+
+§ 9  Moral rights
+
+(1) The Owners reserve all moral rights in the Project, in particular
+    the right to decide whether and how the Project is published (§ 12
+    UrhG), the right to be recognised as its authors (§ 13 UrhG) and the
+    right to object to any distortion or other derogatory treatment
+    (§ 14 UrhG).
+
+(2) The Owners publish the Project under a pseudonym. The use of the
+    pseudonym "GotUrBack-Public" is an exercise of their right under § 13
+    UrhG. The Owners do not consent to any use of the Project, its
+    metadata or its history to identify them.
+
+
+§ 10  Names, titles and marks
+
+(1) The names "GotUrBack", "GotUrBack-Public" and the name of the
+    Project, and any logo or other sign used for them, are reserved to
+    the Owners to the extent rights in them exist, including any rights
+    in names (§ 12 of the German Civil
+    Code, "BGB") and in titles of works and business designations
+    (§ 5 of the German Trade Mark Act, "MarkenG").
+
+(2) You may not use any such name or sign as a name, title, trademark,
+    domain, account name, package name or keyword, and may not use it in
+    any way that is likely to cause confusion with the Owners or the
+    Project.
+
+
+---------------------------------------------------------------------------
+CHAPTER 3 - LIMITS SET BY LAW AND BY GITHUB
+---------------------------------------------------------------------------
+
+§ 11  GitHub
+
+(1) The Project is hosted on GitHub. While the repository is public, the
+    GitHub Terms give GitHub and its affiliates the rights set out there
+    and give GitHub users a limited license to use, display, perform and
+    reproduce (by forking) the Project through the GitHub service, as
+    GitHub's functionality permits.
+
+(2) This License respects those rights only as far and as long as the
+    GitHub Terms validly require. It does not grant, extend or confirm
+    any of them. Those rights exist solely under the GitHub Terms.
+
+(3) Everything that the GitHub Terms do not require remains prohibited,
+    in particular:
+    (a) any Use outside the GitHub service;
+    (b) cloning, downloading or otherwise copying the Project for local
+        use, to the extent the GitHub Terms do not require it;
+    (c) modifying the Project;
+    (d) distributing or publishing the Project, or any part of it,
+        outside the GitHub service; and
+    (e) any act under § 6(1)(n) and (o) by any person other than GitHub
+        and its affiliates to the extent the GitHub Terms give them
+        rights.
+
+(4) A fork of the Project remains subject to this License in full. The
+    holder of a fork receives no right beyond paragraph (1), and the
+    fork must keep this License unchanged.
+
+(5) If the repository is made private, deleted or moved away from
+    GitHub, paragraph (1) ceases to apply to the extent the GitHub Terms
+    allow, and the rights of the Owners are not affected by any copy
+    that still exists.
+
+
+§ 12  Mandatory law
+
+(1) Nothing in this License restricts any right or exception that the
+    applicable law gives You and that cannot be waived, excluded or
+    restricted by the rightholder. Examples under German law, where
+    their conditions are met, are temporary acts of reproduction (§ 44a
+    UrhG), quotation (§ 51 UrhG), certain uses for teaching and
+    scientific research (§§ 60a et seq. UrhG), text and data mining for
+    scientific research (§ 60d UrhG) and the rights under § 69d(2) and
+    (3) and § 69e UrhG.
+
+(2) Any such right or exception applies only within its legal limits and
+    conditions. It is not extended by this License, and nothing in this
+    License is to be read as granting more than the law itself allows.
+
+(3) Where the law allows a rightholder to reserve, exclude or opt out of
+    a statutory exception, the Owners hereby do so to the fullest extent
+    permitted, in particular under § 44b(3) UrhG (see § 13).
+
+(4) The mention of a statutory exception in this License is for
+    information only. It is not an admission that its conditions are
+    met in any particular case.
+
+
+---------------------------------------------------------------------------
+CHAPTER 4 - TEXT AND DATA MINING, ARTIFICIAL INTELLIGENCE
+---------------------------------------------------------------------------
+
+§ 13  Reservation of text and data mining
+
+(1) The Owners, as the rightholders, expressly reserve all uses of the
+    Project for text and data mining. This reservation is made under
+    Article 4(3) of Directive (EU) 2019/790, under § 44b(3) UrhG, under
+    every other law implementing Article 4 of that Directive and under
+    every comparable law anywhere in the world.
+
+(2) The reservation is also made in machine-readable form, both in Annex
+    A3 of this License and by the line "tdm-reservation: 1" contained in
+    it. The Owners may add further machine-readable reservations, for
+    example in a robots.txt file, in metadata or in a TDMRep file; each
+    such reservation confirms this § 13 and none of them is required for
+    its effect.
+
+(3) The reservation applies to every copy of the Project, wherever it is
+    located, including copies on GitHub, in forks, mirrors, archives,
+    caches and datasets.
+
+(4) Text and data mining for the purposes of scientific research under
+    § 60d UrhG and Article 3 of Directive (EU) 2019/790 cannot be
+    reserved; it remains subject to its legal conditions (§ 12).
+
+
+§ 14  No use for artificial intelligence
+
+(1) Except as stated in § 11 and § 12, You may not use the Project or
+    any part of it:
+    (a) to train, pre-train, fine-tune, align, distil, evaluate, test,
+        benchmark or otherwise develop or improve any AI System;
+    (b) to create, enrich or validate any dataset, corpus, index,
+        embedding store or vector database intended for any AI System;
+    (c) as input, prompt, context, retrieval source or reference
+        material for any AI System, including retrieval-augmented
+        generation and code assistants; or
+    (d) to generate output that reproduces, imitates or is derived from
+        the Project.
+
+(2) Providers of general-purpose AI models are reminded of their
+    obligation under Article 53(1)(c) of Regulation (EU) 2024/1689 to
+    identify and comply with reservations of rights expressed under
+    Article 4(3) of Directive (EU) 2019/790, including this reservation.
+
+(3) If the Project or any part of it has nevertheless been used contrary
+    to this § 14, the Owners reserve all claims, including claims for
+    removal of the Project from datasets and models where technically
+    possible.
+
+
+---------------------------------------------------------------------------
+CHAPTER 5 - CONTRIBUTIONS
+---------------------------------------------------------------------------
+
+§ 15  No contributions
+
+(1) The Project is a closed project of two people. Contributions are not
+    wanted, not invited and not accepted.
+
+(2) "Contribution" means any pull request, patch, commit, code, issue,
+    bug report, feature request, suggestion, review, comment, idea,
+    translation, documentation, asset or other material submitted to the
+    Owners or to the repository in any way.
+
+(3) The Owners may ignore, close, lock, hide or delete any Contribution
+    without reply and without giving reasons. They have no obligation to
+    read, review, answer, keep or credit any Contribution.
+
+(4) The availability of pull requests, issues, discussions or similar
+    functions on GitHub is a technical feature of the service and does
+    not invite Contributions.
+
+
+§ 16  Unsolicited submissions
+
+(1) A Contribution submitted despite § 15 does not make its sender an
+    author, joint author, co-owner, contributor or member of the Project,
+    and gives its sender no right, claim, credit, payment or other
+    benefit of any kind in or relating to the Project.
+
+(2) Whoever submits a Contribution despite § 15 grants the Owners, to the
+    maximum extent the applicable law allows, a worldwide, perpetual,
+    irrevocable, transferable, sublicensable and royalty-free right to
+    use, reproduce, modify, publish, distribute and otherwise exploit the
+    Contribution in any way, without attribution. This grant is made so
+    that no Contribution can ever restrict the Owners. It does not mean
+    that the Contribution is accepted.
+
+(3) Copyright itself is not transferred where the applicable law does not
+    allow it (for German law see § 29(1) UrhG); paragraph (2) then
+    operates as the grant of rights of use. Mandatory claims to
+    remuneration under the applicable law remain unaffected.
+
+(4) The Owners remain free to develop, at any time, anything similar or
+    identical to a Contribution independently, and doing so creates no
+    claim of the sender.
+
+
+---------------------------------------------------------------------------
+CHAPTER 6 - PERMISSION
+---------------------------------------------------------------------------
+
+§ 17  Permission
+
+(1) Nobody is meant to receive permission to use the Project.
+
+(2) If the Owners nevertheless decide to permit a specific Use, that
+    permission is valid only if:
+    (a) both Owners give it;
+    (b) it is given in advance, before the Use begins;
+    (c) it is given expressly and in writing (§ 2(5)); and
+    (d) it names the person permitted and the specific Use permitted.
+
+(3) A permission is personal, non-transferable, non-sublicensable,
+    revocable at any time and limited to the Use it names, unless it
+    expressly states otherwise. Any doubt about its scope is resolved in
+    favour of the Owners.
+
+(4) A permission given to one person does not benefit any other person.
+
+
+§ 18  No implied permission
+
+(1) None of the following is permission or creates any right, license
+    or expectation:
+    (a) the repository being public, visible or searchable;
+    (b) the Project being technically possible to view, clone, download,
+        fork or copy;
+    (c) the description, topics, README, website, profile or any other
+        statement about the Project, including the word "education" or
+        any similar word, which refers only to the Owners' own learning;
+    (d) silence, inaction, a missing reply or a delayed reaction of the
+        Owners;
+    (e) the Owners tolerating any Use, in one or in many cases;
+    (f) the presence of this License in any copy;
+    (g) any custom, practice or habit in the open-source community; and
+    (h) any statement by only one Owner.
+
+(2) The absence of a prohibition in any place does not mean that a Use
+    is allowed. Everything not expressly permitted is prohibited.
+
+
+---------------------------------------------------------------------------
+CHAPTER 7 - WARRANTY AND LIABILITY
+---------------------------------------------------------------------------
+
+§ 19  No warranty
+
+(1) To the maximum extent permitted by applicable law, the Project is
+    published "as is" and "as available", without any warranty,
+    guarantee or condition of any kind, whether express or implied,
+    including any warranty of fitness for a particular purpose,
+    merchantability, title, non-infringement, accuracy, completeness,
+    security or freedom from defects, errors or viruses.
+
+(2) The Owners provide no support, maintenance, updates or documentation
+    and are not obliged to keep the Project available.
+
+
+§ 20  Limitation of liability
+
+(1) To the maximum extent permitted by applicable law, the Owners are
+    not liable for any damage, loss or cost of any kind arising from or
+    in connection with the Project or any Use of it, whether in
+    contract, tort or otherwise, including direct, indirect, incidental,
+    consequential and punitive damages and any loss of data, profit or
+    business.
+
+(2) This § 20 does not limit liability that cannot be excluded or limited
+    under the applicable law, in particular, where German law applies,
+    liability for intent and gross negligence, for injury to life, body
+    or health, for fraudulently concealed defects, for guarantees given
+    and under product liability law.
+
+(3) Because the Project is published without any consideration, the
+    Owners are, where German law applies, in any event liable only to
+    the extent provided for a gratuitous provision (cf. §§ 521, 524 BGB).
+
+(4) Anyone who uses the Project contrary to this License does so
+    entirely at their own risk.
+
+
+---------------------------------------------------------------------------
+CHAPTER 8 - ENFORCEMENT
+---------------------------------------------------------------------------
+
+§ 21  Consequences of an infringement
+
+(1) Any Use contrary to this License infringes the rights of the Owners.
+    The Owners reserve every remedy the applicable law provides,
+    including, where German law applies:
+    (a) cease-and-desist and removal claims (§ 97(1) UrhG);
+    (b) damages, including on the basis of a reasonable license fee or
+        the profit made by the infringer (§ 97(2) UrhG);
+    (c) destruction, recall and removal of copies (§ 98 UrhG);
+    (d) disclosure of information about the origin and distribution of
+        copies (§ 101 UrhG); and
+    (e) reimbursement of the costs of a warning letter (§ 97a UrhG) and
+        of legal proceedings.
+
+(2) Unauthorised exploitation of copyrighted works may also be a criminal
+    offence (cf. §§ 106 et seq. UrhG). The Owners reserve the right to
+    file a criminal complaint.
+
+(3) The Owners may also use the remedies of other countries in which
+    protection is claimed, including the United States (17 U.S.C. §§ 106,
+    501 et seq. and § 1202).
+
+
+§ 22  Removal of copies
+
+(1) The Owners may at any time request the removal of any copy of the
+    Project, including through notices to hosting providers, platforms,
+    search engines and dataset or model providers, for example under
+    Article 16 of Regulation (EU) 2022/2065 (Digital Services Act) or
+    17 U.S.C. § 512.
+
+(2) Anyone who holds a copy of the Project contrary to this License must
+    delete it without delay, and in any case upon request.
+
+
+§ 23  No waiver
+
+(1) A failure or delay of the Owners in enforcing any right is not a
+    waiver of that right or of any other right, and does not create a
+    permission.
+
+(2) A waiver is valid only if it complies with § 17(2).
+
+
+---------------------------------------------------------------------------
+CHAPTER 9 - FINAL PROVISIONS
+---------------------------------------------------------------------------
+
+§ 24  Changes to this License
+
+(1) The Owners may change, replace or withdraw this License at any time.
+    The version contained in the repository at any given time applies
+    from the moment it is published.
+
+(2) No change creates any right for You for the past. A permission under
+    § 17 can only be given in the form required there, never by a
+    change of this License alone.
+
+
+§ 25  Severability
+
+(1) If any provision of this License is or becomes invalid or
+    unenforceable, in whole or in part, the remaining provisions remain
+    in force.
+
+(2) An invalid or unenforceable provision is to be read in the way that
+    comes closest to its purpose and is valid. In no case does the
+    invalidity of a provision grant You any right; where this License
+    does not apply, all rights remain reserved by law.
+
+
+§ 26  Interpretation
+
+(1) Headings, the table of contents, the summary and the annexes are for
+    orientation. In case of doubt the operative provisions in §§ 1 to 28
+    prevail.
+
+(2) Words such as "including", "in particular" and "for example" introduce
+    examples and do not limit the general words before them.
+
+(3) This License is to be read as a whole and in light of its purpose to
+    reserve all rights in the Project to the Owners.
+
+
+§ 27  Language versions
+
+(1) This License is published in English (Part A) and in German (Part B).
+
+(2) The English version is authoritative. The German version is a
+    translation provided for convenience. In case of any discrepancy,
+    the English version prevails.
+
+
+§ 28  Applicable law
+
+(1) This License does not choose a governing law.
+
+(2) The existence, scope and infringement of the rights reserved in this
+    License are governed by the law of the country for which protection
+    is claimed (cf. Article 8(1) of Regulation (EC) No 864/2007, "Rome II",
+    and Article 5(2) of the Berne Convention).
+
+
+---------------------------------------------------------------------------
+ANNEX A1 - OVERVIEW OF THE RESERVED RIGHTS
+---------------------------------------------------------------------------
+
+This overview explains in plain words which rights the law gives the
+Owners and how this License treats them. It is for information only; the
+operative provisions are §§ 1 to 28. Statutory provisions are summarised,
+not quoted.
+
+German Copyright Act (UrhG)
+
+  § 2       Protected works, including computer programs. The Project's
+            code, texts and assets can be protected works.
+  § 4       Collections and databases as works. Covered by § 8.
+  § 7       The author is the creator of the work. The Owners are the
+            creators of the Project.
+  § 8       Joint authors. Covered by § 3.
+  § 12      Right of publication. Covered by § 9.
+  § 13      Recognition of authorship, including a pseudonym. Covered by
+            § 9.
+  § 14      Protection against distortion. Covered by § 9.
+  § 15      Exploitation rights in general: reproduction, distribution,
+            public communication. Reserved by § 5 and § 6.
+  § 16      Reproduction. Reserved: § 6(1)(a) to (c).
+  § 17      Distribution. Reserved: § 6(1)(k) to (m).
+  § 19a     Making available to the public. Reserved: § 6(1)(k).
+  § 23      Adaptations and transformations. Reserved: § 6(1)(g) to (j).
+  § 29      Copyright itself cannot be transferred. Relevant for § 16.
+  § 31      Rights of use. None is granted: § 5(3).
+  § 44a     Temporary acts of reproduction. Mandatory: § 12.
+  § 44b     Text and data mining. Reserved: § 13.
+  § 51      Quotation. Mandatory within its limits: § 12.
+  §§ 60a ff. Teaching, research and similar uses. Mandatory within their
+            limits: § 12.
+  § 60d     Text and data mining for scientific research. Cannot be
+            reserved: § 13(4).
+  §§ 69a ff. Special provisions for computer programs. Covered by § 7.
+  § 69c     Acts reserved for programs. Reserved: § 7(2).
+  § 69d     Acts allowed to persons entitled to use. See § 7(3), (4).
+  § 69e     Decompilation for interoperability. Mandatory: § 7(4).
+  §§ 87a ff. Rights of the maker of a database. Reserved: § 8.
+  § 95a     Protection of technical measures. § 6(1)(s).
+  § 95c     Protection of rights management information. § 6(1)(p).
+  § 97      Cease-and-desist and damages. § 21.
+  § 97a     Warning letters. § 21.
+  § 98      Destruction and recall. § 21.
+  § 101     Right to information. § 21.
+  §§ 106 ff. Criminal provisions. § 21(2).
+
+Other German law
+
+  § 12 BGB       Right to a name. § 10.
+  §§ 521, 524 BGB Liability for gratuitous provision. § 20(3).
+  § 5 MarkenG    Titles of works and business designations. § 10.
+
+European Union law
+
+  Directive 2001/29/EC   Copyright in the information society.
+  Directive 2009/24/EC   Legal protection of computer programs. § 7.
+  Directive 96/9/EC      Legal protection of databases. § 8.
+  Directive (EU) 2019/790 Copyright in the Digital Single Market,
+                         Articles 3 and 4 on text and data mining. § 13.
+  Regulation (EU) 2024/1689 Artificial Intelligence Act, Article
+                         53(1)(c). § 14(2).
+  Regulation (EU) 2022/2065 Digital Services Act, Article 16. § 22.
+  Regulation (EC) No 864/2007 Rome II, Article 8. § 28.
+
+International and other law
+
+  Berne Convention for the Protection of Literary and Artistic Works.
+  17 U.S.C. § 106 (exclusive rights), §§ 501 et seq. (infringement),
+  § 512 (notices to service providers), § 1202 (copyright management
+  information).
+
+
+---------------------------------------------------------------------------
+ANNEX A2 - FREQUENTLY ASKED QUESTIONS
+---------------------------------------------------------------------------
+
+The answers below explain this License. They do not change it.
+
+Q: Can I clone the repository to look at the code on my own computer?
+A: No. Viewing on GitHub is possible because of GitHub's terms (§ 11).
+   Copying to your computer is not permitted (§ 6(1)(a), § 11(3)(b)).
+
+Q: Can I run the code just to try it out?
+A: No (§ 6(1)(d)).
+
+Q: Can I use it to learn, for school or for university?
+A: No. "Education" in the repository description refers only to the
+   Owners' own learning (§ 18(1)(c)). Statutory exceptions for teaching
+   and research apply only within their legal limits (§ 12).
+
+Q: Can I copy a small snippet or a single function?
+A: No. The prohibition applies to every part, however small (§ 6(3)).
+
+Q: Can I fork the repository?
+A: GitHub's terms let you fork it on GitHub. The fork stays fully
+   subject to this License. You may not change it, use it or take it
+   outside GitHub (§ 11(3), (4)).
+
+Q: Can I open a pull request or an issue to help?
+A: Please do not. Contributions are not accepted (§ 15). If you submit
+   one anyway, you receive no rights and no credit (§ 16).
+
+Q: Can I use the code to train or prompt an AI model?
+A: No (§ 13, § 14). Text and data mining is expressly reserved.
+
+Q: Can I write about the project or link to it?
+A: Linking to the repository is not prohibited by this License. Quoting
+   is possible only within the limits of mandatory law (§ 12).
+
+Q: I asked one of the Owners and they said yes. Is that enough?
+A: No. Permission must come from both Owners, in advance and in writing
+   (§ 17).
+
+Q: Nobody answered my request. May I go ahead?
+A: No. Silence is never permission (§ 18(1)(d)).
+
+Q: Nothing in the License mentions what I want to do. Is it allowed?
+A: No. Everything not expressly permitted is prohibited (§ 6(2),
+   § 18(2)).
+
+Q: What happens if I use the project anyway?
+A: The Owners may claim cease-and-desist, damages, destruction of copies
+   and costs (§ 21) and request the removal of copies (§ 22).
+
+
+---------------------------------------------------------------------------
+ANNEX A3 - MACHINE-READABLE RESERVATION
+---------------------------------------------------------------------------
+
+The following lines express the reservation of § 13 and § 14 in
+machine-readable form. They apply to every file and every copy of the
+Project.
 
     tdm-reservation: 1
+    ai-training: disallowed
+    ai-use: disallowed
+    license: proprietary
+    rights: all rights reserved
 
-5. No contributions
 
-Pull requests, patches, issues, suggestions and other submissions are not
-wanted and not accepted; the Owners may ignore, close or delete them. No
-submission makes its sender an author, co-owner or contributor of the
-Project or gives its sender any right, claim, credit or payment. Whoever
-submits material anyway allows the Owners, as far as applicable law permits,
-to use it freely and permanently without credit or payment, so that no
-submission can ever restrict the Owners.
+===========================================================================
+              PART B - DEUTSCHE FASSUNG (ÜBERSETZUNG)
+===========================================================================
 
-6. Permission
+Hinweis: Diese deutsche Fassung ist eine Übersetzung. Maßgeblich ist die
+englische Fassung in Teil A (§ 27).
 
-Nobody is meant to receive permission. Permission is valid only if both
-Owners give it in advance, expressly and in writing; one Owner alone is not
-enough. Silence, inaction, a lack of response and the public availability of
-the repository are never permission.
 
-7. Rights you have by law
+ZUSAMMENFASSUNG IN EINFACHER SPRACHE
 
-Nothing in this License limits any right or exception that applicable law
-gives you and that cannot be waived or excluded.
+Dieses Projekt ist nicht Open Source und nicht frei nutzbar. Es gehört
+zwei Personen. Niemand sonst darf es nutzen, ausführen, kopieren,
+herunterladen, klonen, verändern, weitergeben, veröffentlichen, verkaufen
+oder dazu beitragen, und niemand darf es für Text und Data Mining oder
+zum Trainieren künstlicher Intelligenz verwenden. Die Nutzungsbedingungen
+von GitHub erlauben anderen GitHub-Nutzern, dieses Repository anzusehen
+und es auf GitHub zu forken; diese Lizenz fügt dem nichts hinzu. Wer
+unsicher ist, ob etwas erlaubt ist: Es ist nicht erlaubt. Die folgenden
+Regelungen gehen dieser Zusammenfassung vor.
 
-8. No warranty, no liability
 
-To the maximum extent permitted by applicable law, the Project is published
-"as is", without warranty of any kind, and the Owners are not liable for any
-damage arising from the Project or from any use of it.
+---------------------------------------------------------------------------
+KAPITEL 1 - ALLGEMEINE BESTIMMUNGEN
+---------------------------------------------------------------------------
 
-9. General
+§ 1  Gegenstand und Rechtsnatur dieser Lizenz
 
-This License does not limit what the Owners may do with the Project and
-places no obligation on them. Each Owner may enforce it as the law allows.
-If any part of it is invalid or unenforceable, the rest stays in force and
-no right is granted as a result.
+(1) Diese Lizenz legt fest, unter welchen Bedingungen das Projekt
+    veröffentlicht wird. Sie soll klarstellen, dass alle Rechte am
+    Projekt den Inhabern vorbehalten sind und niemand sonst ein Recht
+    daran erhält.
+
+(2) Diese Lizenz ist ein einseitiger Hinweis auf vorbehaltene Rechte. Sie
+    ist kein Angebot zum Abschluss eines Vertrags und hängt nicht davon
+    ab, dass jemand sie annimmt, liest oder ihr zustimmt. Die hier
+    vorbehaltenen Rechte bestehen kraft Gesetzes, insbesondere nach dem
+    Urheberrecht und den verwandten Schutzrechten; diese Lizenz benennt
+    sie nur und stellt klar, dass auf sie nicht verzichtet wird.
+
+(3) Die Bezeichnung "Lizenz" wird verwendet, weil Dateien dieser Art
+    üblicherweise so heißen. Sie bedeutet nicht, dass eine Lizenz erteilt
+    wird. Es wird keine Lizenz erteilt.
+
+(4) Diese Lizenz gilt weltweit, für jede Kopie des Projekts und für jeden
+    Teil davon, gleich wie und woher sie erlangt wurde.
+
+
+§ 2  Begriffsbestimmungen
+
+In dieser Lizenz bedeutet:
+
+(1) "Inhaber" die beiden natürlichen Personen, die das Projekt gemeinsam
+    erschaffen, innehaben und über das GitHub-Konto "GotUrBack-Public"
+    veröffentlichen, in ihrem gemeinsamen Handeln. "Ein Inhaber" ist
+    jede von ihnen.
+
+(2) "Projekt" alles, was in dem Repository
+    https://github.com/GotUrBack-Public/sandbox enthalten ist oder zu
+    irgendeinem Zeitpunkt enthalten war, auch nach einer Umbenennung,
+    Übertragung oder Verlegung dieses Repositorys, insbesondere:
+    (a) Quellcode, Objektcode und jede andere Form von Software;
+    (b) Dokumentation, Kommentare, Texte, README-Dateien und
+        Beschreibungen;
+    (c) Bilder, Grafiken, Icons, Designs, Audio, Video und andere
+        Medien;
+    (d) Daten, Datenbanken, Konfigurations- und Build-Dateien;
+    (e) die Commit-Historie, Commit-Nachrichten, Branches, Tags, Releases
+        und jede Version, ob vergangen, gegenwärtig oder künftig;
+    (f) die Auswahl, Anordnung und Struktur all dessen; und
+    (g) jede Kopie, jeder Auszug, Teil, jede Übersetzung, Bearbeitung
+        oder sonstige Ableitung von alledem, wo auch immer sie sich
+        befindet.
+    Material, an dem Dritten die Rechte zustehen, ist nicht Teil des
+    Projekts; es bleibt seinen eigenen Bedingungen unterworfen.
+
+(3) "Sie" jede natürliche oder juristische Person außer den Inhabern,
+    einschließlich aller Personen, die für eine solche Person handeln,
+    und jeder Software, jedes Bots, Crawlers oder automatisierten
+    Systems, das von oder für eine solche Person betrieben wird.
+
+(4) "Nutzung" jede Handlung in Bezug auf das Projekt, gleich ob sie
+    gesetzlich dem Rechteinhaber vorbehalten ist, insbesondere jede in
+    § 6 genannte Handlung.
+
+(5) "Schriftlich" ein eigenhändig oder mit qualifizierter elektronischer
+    Signatur unterzeichnetes Dokument oder eine Erklärung in Textform
+    (etwa eine E-Mail), die ihren Absender eindeutig erkennen lässt. Eine
+    Nachricht in einem sozialen Netzwerk, in einem Chat, in einem Issue
+    oder in einem Kommentar zu einem Pull Request ist nicht "schriftlich"
+    im Sinne von § 17.
+
+(6) "GitHub-Bedingungen" die GitHub Terms of Service in ihrer jeweils
+    geltenden Fassung, abrufbar unter
+    https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+
+(7) "Text und Data Mining" jede automatisierte Analysetechnik, die darauf
+    abzielt, Text und Daten in digitaler Form zu analysieren, um daraus
+    Informationen wie Muster, Trends und Korrelationen zu gewinnen, im
+    Sinne von Artikel 2 Nummer 2 der Richtlinie (EU) 2019/790 und § 44b
+    Absatz 1 des Urheberrechtsgesetzes ("UrhG").
+
+(8) "KI-System" jedes Modell, System oder Verfahren der künstlichen
+    Intelligenz oder des maschinellen Lernens, einschließlich großer
+    Sprachmodelle, Code-Modelle, generativer Modelle, Klassifikatoren und
+    Embedding-Modelle, sowie jedes "KI-System" und jedes "KI-Modell mit
+    allgemeinem Verwendungszweck" im Sinne der Verordnung (EU) 2024/1689
+    (KI-Verordnung).
+
+(9) Verweise auf Gesetze beziehen sich auf die jeweils maßgebliche
+    Fassung. Verweise auf deutsche Gesetze dienen der Klarheit; sie
+    enthalten keine Wahl deutschen Rechts (siehe § 28).
+
+
+§ 3  Die Inhaber und ihre gemeinsame Inhaberschaft
+
+(1) Das Projekt wird von den beiden Inhabern gemeinsam geschaffen. Soweit
+    sich ihre Anteile nicht gesondert verwerten lassen, sind sie
+    Miturheber im Sinne von § 8 UrhG, und die Rechte am Projekt stehen
+    ihnen gemeinsam zu.
+
+(2) Jede Entscheidung über das Projekt, insbesondere jede Erlaubnis nach
+    § 17, erfordert beide Inhaber. Ein Inhaber allein kann Ihnen kein
+    Recht am Projekt einräumen.
+
+(3) Jeder Inhaber kann die Rechte am Projekt allein durchsetzen, auch für
+    den anderen Inhaber, soweit das anwendbare Recht dies zulässt (für
+    das deutsche Recht siehe § 8 Absatz 2 Satz 3 UrhG).
+
+(4) Das Verhältnis der Inhaber untereinander ist allein deren Sache.
+    Nichts in dieser Lizenz beschränkt die Inhaber oder begründet eine
+    Pflicht eines von ihnen Ihnen gegenüber.
+
+
+§ 4  Geltungsbereich
+
+(1) Diese Lizenz erfasst das Projekt als Ganzes und jeden seiner Teile,
+    auch Teile, die nach der ersten Veröffentlichung dieser Lizenz
+    hinzukommen.
+
+(2) Diese Lizenz erfasst auch jede Kopie des Projekts, einschließlich
+    Forks, Spiegelungen, Archiven, Caches, Downloads, Ausdrucken sowie
+    Kopien im Arbeitsspeicher oder in einem Datensatz, gleich wer sie
+    angefertigt hat oder wo sie gespeichert sind.
+
+(3) Ob ein bestimmter Teil des Projekts urheberrechtlich, durch ein
+    anderes Recht oder gar nicht geschützt ist, berührt diese Lizenz
+    nicht, soweit ein Recht besteht; soweit ein Teil nicht geschützt
+    ist, stimmen die Inhaber seiner Nutzung gleichwohl nicht zu.
+
+
+---------------------------------------------------------------------------
+KAPITEL 2 - VORBEHALT ALLER RECHTE
+---------------------------------------------------------------------------
+
+§ 5  Alle Rechte vorbehalten
+
+(1) Alle Rechte am Projekt, insbesondere alle Urheberrechte,
+    Nutzungsrechte, verwandten Schutzrechte, Datenbankrechte, Rechte an
+    Namen und Titeln und alle sonstigen Rechte des geistigen Eigentums,
+    stehen ausschließlich den Inhabern zu und sind weltweit vorbehalten.
+
+(2) Ihnen wird keinerlei Recht, Lizenz, Erlaubnis oder Zustimmung
+    eingeräumt, weder ausdrücklich noch stillschweigend, durch
+    schlüssiges Verhalten, aufgrund eines Vertrauenstatbestands, durch
+    Erschöpfung oder auf sonstige Weise, außer im Umfang von § 11 und
+    § 12.
+
+(3) Insbesondere wird kein Nutzungsrecht im Sinne von § 31 UrhG
+    eingeräumt, weder ein einfaches noch ein ausschließliches, und aus
+    dem Zweck der Veröffentlichung ergibt sich kein Recht (§ 31 Absatz 5
+    UrhG). Zweck der Veröffentlichung ist allein, den Inhabern die
+    gemeinsame Arbeit am Projekt zu ermöglichen.
+
+
+§ 6  Verbotene Handlungen
+
+(1) Außer im Umfang von § 11 und § 12 dürfen Sie zu keinem Zweck, gleich
+    ob privat, persönlich, zu Bildungszwecken, akademisch,
+    wissenschaftlich, gemeinnützig, behördlich oder gewerblich,
+    Folgendes tun:
+
+    Vervielfältigung und Speicherung
+    (a) das Projekt oder einen Teil davon klonen, herunterladen, abrufen
+        (fetch, pull), exportieren, speichern, archivieren, zwischen-
+        speichern, spiegeln oder auf andere Weise vervielfältigen, in
+        jeder Form und auf jedem Träger (vgl. § 16 und § 69c Nr. 1
+        UrhG);
+    (b) eine Kopie des Projekts oder eines Teils davon behalten;
+    (c) das Projekt oder einen Teil davon ausdrucken;
+
+    Ausführung und technische Nutzung
+    (d) das Projekt oder einen Teil davon ausführen, laden, installieren,
+        kompilieren, bauen, interpretieren, testen, debuggen,
+        benchmarken, profilieren oder bereitstellen (deployen);
+    (e) das Projekt oder einen Teil davon hosten oder als Dienst,
+        Produkt, Funktion oder Komponente anbieten, online oder offline;
+    (f) das Projekt oder einen Teil davon als Abhängigkeit, Bibliothek,
+        Modul, Plugin, Vorlage, Startprojekt, Beispiel oder Boilerplate
+        verwenden;
+
+    Änderungen und abgeleitete Werke
+    (g) das Projekt oder einen Teil davon ändern, bearbeiten, anpassen,
+        übersetzen, portieren, refaktorieren, umschreiben, erweitern,
+        kürzen, umgestalten, dekompilieren, disassemblieren oder
+        zurückentwickeln (vgl. § 23 und § 69c Nr. 2 UrhG), soweit nicht
+        zwingendes Recht es erlaubt (§ 12);
+    (h) ein abgeleitetes Werk, eine Bearbeitung, einen Remix, eine
+        Zusammenstellung oder Sammlung schaffen, die auf dem Projekt
+        oder einem Teil davon beruht oder es enthält;
+    (i) Code, Text oder anderes Material aus dem Projekt in ein anderes
+        Werk, eine andere Codebasis, ein Dokument oder ein Projekt
+        kopieren, einfügen oder übernehmen;
+    (j) das Projekt oder einen Teil davon mit einem anderen Werk
+        zusammenführen, verbinden oder verlinken (im technischen Sinne
+        des Linkens von Software);
+
+    Verbreitung und Zugänglichmachung
+    (k) das Projekt oder einen Teil davon verbreiten, teilen,
+        veröffentlichen, erneut veröffentlichen, hochladen, posten,
+        versenden, übermitteln, senden, spiegeln oder auf andere Weise
+        zugänglich machen, gleich ob der Öffentlichkeit, einer Gruppe
+        oder einer einzelnen Person (vgl. §§ 17, 19a und § 69c Nr. 3
+        und 4 UrhG);
+    (l) das Projekt, einen Teil davon oder ein Recht daran verkaufen,
+        vermieten, verleihen, verpachten, lizenzieren, unterlizenzieren,
+        abtreten, verpfänden oder auf andere Weise übertragen oder
+        kommerzialisieren;
+    (m) das Projekt oder einen Teil davon in ein Paket, eine Registry,
+        eine Distribution, ein Container-Image, ein Archiv, einen
+        Datensatz oder eine Sammlung aufnehmen;
+
+    Data Mining und KI
+    (n) Text und Data Mining am Projekt vornehmen (§ 13);
+    (o) das Projekt für irgendeinen Zweck im Zusammenhang mit einem
+        KI-System verwenden (§ 14);
+
+    Hinweise und Identität
+    (p) einen Urheberrechtsvermerk, diese Lizenz, Angaben zu den
+        Urhebern oder andere Informationen, die die Inhaber oder die
+        Nutzungsbedingungen kennzeichnen, entfernen, verändern,
+        verbergen oder unkenntlich machen (vgl. § 95c UrhG);
+    (q) die Urheberschaft oder Inhaberschaft am Projekt oder an einem
+        Teil davon für sich beanspruchen oder es als eigenes Werk
+        ausgeben;
+    (r) behaupten oder den Eindruck erwecken, die Inhaber unterstützten,
+        förderten oder seien verbunden mit Ihnen, Ihrem Werk oder Ihrem
+        Produkt;
+
+    Umgehung und Beihilfe
+    (s) eine technische Maßnahme umgehen, die das Projekt schützt
+        (vgl. § 95a UrhG);
+    (t) eine der in diesem § 6 genannten Handlungen versuchen,
+        vorbereiten, gestatten, ermöglichen, unterstützen, veranlassen
+        oder einen anderen dazu ermutigen.
+
+(2) Die Aufzählung in Absatz 1 ist nicht abschließend. Jede Nutzung, die
+    nicht ausdrücklich durch zwingendes Recht oder nach § 11 erlaubt
+    ist, ist verboten.
+
+(3) Jede in Absatz 1 genannte Handlung ist verboten, gleich ob sie das
+    ganze Projekt oder nur einen noch so kleinen Teil betrifft und ob sie
+    von Hand oder automatisiert vorgenommen wird.
+
+
+§ 7  Software
+
+(1) Im Projekt enthaltene Computerprogramme sind als Werke nach § 2
+    Absatz 1 Nr. 1 und §§ 69a ff. UrhG sowie nach der Richtlinie
+    2009/24/EG über den Rechtsschutz von Computerprogrammen geschützt.
+
+(2) Die dem Rechteinhaber durch § 69c UrhG vorbehaltenen Handlungen,
+    nämlich die Vervielfältigung, die Übersetzung, Bearbeitung, das
+    Arrangement und andere Umarbeitungen, die Verbreitung und die
+    öffentliche Zugänglichmachung, sind den Inhabern vorbehalten.
+
+(3) Sie sind nicht zur Verwendung der Computerprogramme berechtigt im
+    Sinne von § 69d UrhG, weil Ihnen kein Nutzungsrecht eingeräumt wird.
+
+(4) Rechte, die § 69d Absatz 2 und 3 und § 69e UrhG einer zur Verwendung
+    eines Programms berechtigten Person geben, insbesondere die
+    Dekompilierung zur Herstellung der Interoperabilität, bleiben
+    unberührt, soweit sie auf Sie anwendbar sind (§ 69g Absatz 2 UrhG
+    und § 12 dieser Lizenz).
+
+
+§ 8  Datenbanken und Sammlungen
+
+(1) Soweit das Projekt oder ein Teil davon eine Datenbank oder Sammlung
+    ist, behalten sich die Inhaber alle Rechte des Datenbankherstellers
+    (§§ 87a ff. UrhG; Richtlinie 96/9/EG) und alle Rechte an der Auswahl
+    und Anordnung (§ 4 UrhG) vor.
+
+(2) Sie dürfen die Datenbank weder ganz noch in einem wesentlichen Teil
+    entnehmen oder weiterverwenden und unwesentliche Teile nicht
+    wiederholt und systematisch entnehmen oder weiterverwenden.
+
+
+§ 9  Urheberpersönlichkeitsrechte
+
+(1) Die Inhaber behalten sich alle Urheberpersönlichkeitsrechte am
+    Projekt vor, insbesondere das Recht zu bestimmen, ob und wie das
+    Projekt veröffentlicht wird (§ 12 UrhG), das Recht auf Anerkennung
+    ihrer Urheberschaft (§ 13 UrhG) und das Recht, eine Entstellung oder
+    andere Beeinträchtigung zu verbieten (§ 14 UrhG).
+
+(2) Die Inhaber veröffentlichen das Projekt unter einem Pseudonym. Die
+    Verwendung des Pseudonyms "GotUrBack-Public" ist Ausübung ihres
+    Rechts nach § 13 UrhG. Die Inhaber stimmen keiner Nutzung des
+    Projekts, seiner Metadaten oder seiner Historie zu, die dazu dient,
+    sie zu identifizieren.
+
+
+§ 10  Namen, Titel und Kennzeichen
+
+(1) Die Namen "GotUrBack", "GotUrBack-Public" und der Name des Projekts
+    sowie jedes dafür verwendete Logo oder sonstige Zeichen sind den
+    Inhabern vorbehalten, soweit Rechte daran bestehen, einschließlich
+    etwaiger Namensrechte (§ 12 des Bürgerlichen Gesetzbuchs, "BGB")
+    und Rechte an Werktiteln und Unternehmenskennzeichen (§ 5 des
+    Markengesetzes, "MarkenG").
+
+(2) Sie dürfen keinen solchen Namen und kein solches Zeichen als Namen,
+    Titel, Marke, Domain, Kontonamen, Paketnamen oder Suchbegriff
+    verwenden und es nicht in einer Weise verwenden, die eine
+    Verwechslung mit den Inhabern oder dem Projekt hervorrufen kann.
+
+
+---------------------------------------------------------------------------
+KAPITEL 3 - GRENZEN DURCH GESETZ UND DURCH GITHUB
+---------------------------------------------------------------------------
+
+§ 11  GitHub
+
+(1) Das Projekt wird auf GitHub gehostet. Solange das Repository
+    öffentlich ist, geben die GitHub-Bedingungen GitHub und den mit ihm
+    verbundenen Unternehmen die dort genannten Rechte und den Nutzern
+    von GitHub eine beschränkte Lizenz, das Projekt über den Dienst
+    GitHub zu nutzen, anzuzeigen, wiederzugeben und (durch Forken) zu
+    vervielfältigen, soweit die Funktionen von GitHub dies zulassen.
+
+(2) Diese Lizenz respektiert diese Rechte nur, soweit und solange die
+    GitHub-Bedingungen dies wirksam verlangen. Sie räumt keines dieser
+    Rechte ein, erweitert oder bestätigt es nicht. Diese Rechte bestehen
+    allein nach den GitHub-Bedingungen.
+
+(3) Alles, was die GitHub-Bedingungen nicht verlangen, bleibt verboten,
+    insbesondere:
+    (a) jede Nutzung außerhalb des Dienstes GitHub;
+    (b) das Klonen, Herunterladen oder sonstige Kopieren des Projekts zur
+        lokalen Nutzung, soweit die GitHub-Bedingungen dies nicht
+        verlangen;
+    (c) das Ändern des Projekts;
+    (d) das Verbreiten oder Veröffentlichen des Projekts oder eines Teils
+        davon außerhalb des Dienstes GitHub; und
+    (e) jede Handlung nach § 6 Absatz 1 Buchstabe n und o durch andere
+        Personen als GitHub und die mit ihm verbundenen Unternehmen,
+        soweit die GitHub-Bedingungen diesen Rechte geben.
+
+(4) Ein Fork des Projekts bleibt dieser Lizenz vollständig unterworfen.
+    Wer einen Fork hält, erhält kein Recht über Absatz 1 hinaus, und der
+    Fork muss diese Lizenz unverändert enthalten.
+
+(5) Wird das Repository privat gestellt, gelöscht oder von GitHub
+    entfernt, entfällt Absatz 1, soweit die GitHub-Bedingungen dies
+    zulassen; noch vorhandene Kopien berühren die Rechte der Inhaber
+    nicht.
+
+
+§ 12  Zwingendes Recht
+
+(1) Nichts in dieser Lizenz beschränkt ein Recht oder eine Schranke, die
+    Ihnen das anwendbare Recht gibt und die der Rechteinhaber nicht
+    abbedingen, ausschließen oder einschränken kann. Beispiele nach
+    deutschem Recht, soweit ihre Voraussetzungen vorliegen, sind
+    vorübergehende Vervielfältigungshandlungen (§ 44a UrhG), das
+    Zitatrecht (§ 51 UrhG), bestimmte Nutzungen für Unterricht und
+    wissenschaftliche Forschung (§§ 60a ff. UrhG), Text und Data Mining
+    für Zwecke der wissenschaftlichen Forschung (§ 60d UrhG) und die
+    Rechte nach § 69d Absatz 2 und 3 und § 69e UrhG.
+
+(2) Ein solches Recht oder eine solche Schranke gilt nur in ihren
+    gesetzlichen Grenzen und unter ihren gesetzlichen Voraussetzungen.
+    Diese Lizenz erweitert sie nicht, und nichts in dieser Lizenz ist so
+    zu verstehen, dass es mehr einräumt, als das Gesetz selbst erlaubt.
+
+(3) Soweit das Gesetz dem Rechteinhaber erlaubt, sich eine gesetzliche
+    Schranke vorzubehalten, sie auszuschließen oder ihr zu
+    widersprechen, tun die Inhaber dies hiermit im größtmöglichen
+    Umfang, insbesondere nach § 44b Absatz 3 UrhG (siehe § 13).
+
+(4) Die Erwähnung einer gesetzlichen Schranke in dieser Lizenz dient nur
+    der Information. Sie ist kein Eingeständnis, dass ihre
+    Voraussetzungen in einem bestimmten Fall vorliegen.
+
+
+---------------------------------------------------------------------------
+KAPITEL 4 - TEXT UND DATA MINING, KÜNSTLICHE INTELLIGENZ
+---------------------------------------------------------------------------
+
+§ 13  Nutzungsvorbehalt für Text und Data Mining
+
+(1) Die Inhaber behalten sich als Rechteinhaber jede Nutzung des
+    Projekts für Text und Data Mining ausdrücklich vor. Dieser Vorbehalt
+    wird erklärt nach Artikel 4 Absatz 3 der Richtlinie (EU) 2019/790,
+    nach § 44b Absatz 3 UrhG, nach jedem anderen Gesetz zur Umsetzung von
+    Artikel 4 dieser Richtlinie und nach jedem vergleichbaren Gesetz
+    weltweit.
+
+(2) Der Vorbehalt wird auch in maschinenlesbarer Form erklärt, sowohl in
+    Anhang A3 dieser Lizenz als auch durch die dort enthaltene Zeile
+    "tdm-reservation: 1". Die Inhaber können weitere maschinenlesbare
+    Vorbehalte hinzufügen, etwa in einer robots.txt-Datei, in Metadaten
+    oder in einer TDMRep-Datei; jeder solche Vorbehalt bestätigt diesen
+    § 13, und keiner davon ist für seine Wirkung erforderlich.
+
+(3) Der Vorbehalt gilt für jede Kopie des Projekts, wo auch immer sie
+    sich befindet, einschließlich Kopien auf GitHub, in Forks,
+    Spiegelungen, Archiven, Caches und Datensätzen.
+
+(4) Text und Data Mining für Zwecke der wissenschaftlichen Forschung nach
+    § 60d UrhG und Artikel 3 der Richtlinie (EU) 2019/790 kann nicht
+    vorbehalten werden; es bleibt an seine gesetzlichen Voraussetzungen
+    gebunden (§ 12).
+
+
+§ 14  Keine Nutzung für künstliche Intelligenz
+
+(1) Außer im Umfang von § 11 und § 12 dürfen Sie das Projekt oder einen
+    Teil davon nicht verwenden,
+    (a) um ein KI-System zu trainieren, vorzutrainieren, feinabzustimmen,
+        auszurichten, zu destillieren, zu evaluieren, zu testen, zu
+        benchmarken oder auf andere Weise zu entwickeln oder zu
+        verbessern;
+    (b) um einen Datensatz, Korpus, Index, Embedding-Speicher oder eine
+        Vektordatenbank für ein KI-System zu erstellen, anzureichern oder
+        zu validieren;
+    (c) als Eingabe, Prompt, Kontext, Abrufquelle oder Referenzmaterial
+        für ein KI-System, einschließlich Retrieval-Augmented Generation
+        und Code-Assistenten; oder
+    (d) um Ausgaben zu erzeugen, die das Projekt wiedergeben, nachahmen
+        oder davon abgeleitet sind.
+
+(2) Anbieter von KI-Modellen mit allgemeinem Verwendungszweck werden an
+    ihre Pflicht nach Artikel 53 Absatz 1 Buchstabe c der Verordnung (EU)
+    2024/1689 erinnert, nach Artikel 4 Absatz 3 der Richtlinie (EU)
+    2019/790 erklärte Rechtevorbehalte zu ermitteln und einzuhalten,
+    einschließlich dieses Vorbehalts.
+
+(3) Wurde das Projekt oder ein Teil davon dennoch entgegen diesem § 14
+    verwendet, behalten sich die Inhaber alle Ansprüche vor,
+    einschließlich Ansprüchen auf Entfernung des Projekts aus
+    Datensätzen und Modellen, soweit technisch möglich.
+
+
+---------------------------------------------------------------------------
+KAPITEL 5 - BEITRÄGE
+---------------------------------------------------------------------------
+
+§ 15  Keine Beiträge
+
+(1) Das Projekt ist ein geschlossenes Projekt zweier Personen. Beiträge
+    sind nicht erwünscht, nicht erbeten und werden nicht angenommen.
+
+(2) "Beitrag" ist jeder Pull Request, Patch, Commit, Code, jedes Issue,
+    jeder Fehlerbericht, Funktionswunsch, Vorschlag, jede Prüfung
+    (Review), jeder Kommentar, jede Idee, Übersetzung, Dokumentation,
+    jedes Medium und jedes sonstige Material, das den Inhabern oder dem
+    Repository auf irgendeine Weise übermittelt wird.
+
+(3) Die Inhaber dürfen jeden Beitrag ohne Antwort und ohne Begründung
+    ignorieren, schließen, sperren, ausblenden oder löschen. Sie sind
+    nicht verpflichtet, einen Beitrag zu lesen, zu prüfen, zu
+    beantworten, aufzubewahren oder zu nennen.
+
+(4) Dass auf GitHub Pull Requests, Issues, Diskussionen oder ähnliche
+    Funktionen verfügbar sind, ist eine technische Eigenschaft des
+    Dienstes und keine Aufforderung zu Beiträgen.
+
+
+§ 16  Unaufgeforderte Einreichungen
+
+(1) Ein trotz § 15 eingereichter Beitrag macht den Einsender nicht zum
+    Urheber, Miturheber, Mitinhaber, Mitwirkenden oder Mitglied des
+    Projekts und gibt ihm keinerlei Recht, Anspruch, Nennung, Vergütung
+    oder sonstigen Vorteil am oder im Zusammenhang mit dem Projekt.
+
+(2) Wer trotz § 15 einen Beitrag einreicht, räumt den Inhabern im
+    größtmöglichen nach dem anwendbaren Recht zulässigen Umfang ein
+    weltweites, zeitlich unbegrenztes, unwiderrufliches, übertragbares,
+    unterlizenzierbares und unentgeltliches Recht ein, den Beitrag auf
+    jede Weise zu nutzen, zu vervielfältigen, zu ändern, zu
+    veröffentlichen, zu verbreiten und sonst zu verwerten, ohne
+    Namensnennung. Diese Einräumung erfolgt, damit kein Beitrag die
+    Inhaber jemals einschränken kann. Sie bedeutet nicht, dass der
+    Beitrag angenommen wird.
+
+(3) Das Urheberrecht selbst wird nicht übertragen, soweit das anwendbare
+    Recht dies nicht zulässt (für das deutsche Recht siehe § 29 Absatz 1
+    UrhG); Absatz 2 wirkt dann als Einräumung von Nutzungsrechten.
+    Zwingende Vergütungsansprüche nach dem anwendbaren Recht bleiben
+    unberührt.
+
+(4) Die Inhaber bleiben jederzeit frei, etwas einem Beitrag Ähnliches
+    oder Gleiches unabhängig selbst zu entwickeln; dies begründet keinen
+    Anspruch des Einsenders.
+
+
+---------------------------------------------------------------------------
+KAPITEL 6 - ERLAUBNIS
+---------------------------------------------------------------------------
+
+§ 17  Erlaubnis
+
+(1) Niemand soll eine Erlaubnis zur Nutzung des Projekts erhalten.
+
+(2) Entscheiden sich die Inhaber dennoch, eine bestimmte Nutzung zu
+    erlauben, ist diese Erlaubnis nur wirksam, wenn sie
+    (a) von beiden Inhabern erteilt wird;
+    (b) im Voraus erteilt wird, bevor die Nutzung beginnt;
+    (c) ausdrücklich und schriftlich (§ 2 Absatz 5) erteilt wird; und
+    (d) die berechtigte Person und die konkret erlaubte Nutzung nennt.
+
+(3) Eine Erlaubnis ist persönlich, nicht übertragbar, nicht
+    unterlizenzierbar, jederzeit widerruflich und auf die genannte
+    Nutzung beschränkt, soweit sie nicht ausdrücklich etwas anderes
+    bestimmt. Zweifel über ihren Umfang gehen zugunsten der Inhaber.
+
+(4) Eine einer Person erteilte Erlaubnis kommt keiner anderen Person
+    zugute.
+
+
+§ 18  Keine stillschweigende Erlaubnis
+
+(1) Nichts des Folgenden ist eine Erlaubnis oder begründet ein Recht,
+    eine Lizenz oder eine Erwartung:
+    (a) dass das Repository öffentlich, sichtbar oder auffindbar ist;
+    (b) dass es technisch möglich ist, das Projekt anzusehen, zu klonen,
+        herunterzuladen, zu forken oder zu kopieren;
+    (c) die Beschreibung, Topics, README, Website, das Profil oder eine
+        andere Aussage über das Projekt, einschließlich des Wortes
+        "Education" oder eines ähnlichen Wortes, das sich nur auf das
+        eigene Lernen der Inhaber bezieht;
+    (d) Schweigen, Untätigkeit, eine fehlende Antwort oder eine
+        verspätete Reaktion der Inhaber;
+    (e) dass die Inhaber eine Nutzung in einem oder vielen Fällen
+        dulden;
+    (f) dass diese Lizenz in einer Kopie enthalten ist;
+    (g) Gebräuche, Gepflogenheiten oder Gewohnheiten in der
+        Open-Source-Gemeinschaft; und
+    (h) eine Aussage nur eines Inhabers.
+
+(2) Dass eine Nutzung an einer Stelle nicht verboten ist, bedeutet nicht,
+    dass sie erlaubt ist. Alles, was nicht ausdrücklich erlaubt ist, ist
+    verboten.
+
+
+---------------------------------------------------------------------------
+KAPITEL 7 - GEWÄHRLEISTUNG UND HAFTUNG
+---------------------------------------------------------------------------
+
+§ 19  Keine Gewährleistung
+
+(1) Im größtmöglichen nach dem anwendbaren Recht zulässigen Umfang wird
+    das Projekt "wie besehen" und "wie verfügbar" veröffentlicht, ohne
+    Gewährleistung, Garantie oder Zusicherung jeglicher Art, weder
+    ausdrücklich noch stillschweigend, einschließlich der Eignung für
+    einen bestimmten Zweck, der Marktgängigkeit, der Rechtsinhaberschaft,
+    der Nichtverletzung von Rechten Dritter, der Richtigkeit,
+    Vollständigkeit, Sicherheit oder Freiheit von Mängeln, Fehlern oder
+    Viren.
+
+(2) Die Inhaber leisten keine Unterstützung, Wartung, Aktualisierung oder
+    Dokumentation und sind nicht verpflichtet, das Projekt verfügbar zu
+    halten.
+
+
+§ 20  Haftungsbeschränkung
+
+(1) Im größtmöglichen nach dem anwendbaren Recht zulässigen Umfang haften
+    die Inhaber nicht für Schäden, Verluste oder Kosten jeglicher Art,
+    die aus dem Projekt oder einer Nutzung des Projekts oder im
+    Zusammenhang damit entstehen, gleich ob aus Vertrag, unerlaubter
+    Handlung oder sonstigem Rechtsgrund, einschließlich unmittelbarer,
+    mittelbarer, beiläufiger, Folge- und Strafschäden sowie jedes
+    Verlusts von Daten, Gewinn oder Geschäft.
+
+(2) Dieser § 20 beschränkt keine Haftung, die nach dem anwendbaren Recht
+    nicht ausgeschlossen oder beschränkt werden kann, insbesondere, soweit
+    deutsches Recht anwendbar ist, die Haftung für Vorsatz und grobe
+    Fahrlässigkeit, für die Verletzung des Lebens, des Körpers oder der
+    Gesundheit, für arglistig verschwiegene Mängel, für übernommene
+    Garantien und nach dem Produkthaftungsrecht.
+
+(3) Da das Projekt ohne jede Gegenleistung veröffentlicht wird, haften
+    die Inhaber, soweit deutsches Recht anwendbar ist, jedenfalls nur in
+    dem Umfang, der für eine unentgeltliche Zuwendung vorgesehen ist
+    (vgl. §§ 521, 524 BGB).
+
+(4) Wer das Projekt entgegen dieser Lizenz nutzt, tut dies vollständig
+    auf eigenes Risiko.
+
+
+---------------------------------------------------------------------------
+KAPITEL 8 - DURCHSETZUNG
+---------------------------------------------------------------------------
+
+§ 21  Folgen einer Rechtsverletzung
+
+(1) Jede Nutzung entgegen dieser Lizenz verletzt die Rechte der Inhaber.
+    Die Inhaber behalten sich jeden Rechtsbehelf vor, den das anwendbare
+    Recht vorsieht, soweit deutsches Recht anwendbar ist, insbesondere:
+    (a) Ansprüche auf Unterlassung und Beseitigung (§ 97 Absatz 1 UrhG);
+    (b) Schadensersatz, auch auf Grundlage einer angemessenen
+        Lizenzgebühr oder des vom Verletzer erzielten Gewinns (§ 97
+        Absatz 2 UrhG);
+    (c) Vernichtung, Rückruf und Überlassung von Kopien (§ 98 UrhG);
+    (d) Auskunft über Herkunft und Vertriebsweg von Kopien (§ 101 UrhG);
+        und
+    (e) Ersatz der Kosten einer Abmahnung (§ 97a UrhG) und eines
+        gerichtlichen Verfahrens.
+
+(2) Die unerlaubte Verwertung urheberrechtlich geschützter Werke kann
+    auch strafbar sein (vgl. §§ 106 ff. UrhG). Die Inhaber behalten sich
+    vor, Strafantrag zu stellen.
+
+(3) Die Inhaber können auch die Rechtsbehelfe anderer Staaten nutzen, für
+    die Schutz beansprucht wird, einschließlich der Vereinigten Staaten
+    (17 U.S.C. §§ 106, 501 ff. und § 1202).
+
+
+§ 22  Entfernung von Kopien
+
+(1) Die Inhaber können jederzeit die Entfernung jeder Kopie des Projekts
+    verlangen, auch durch Meldungen an Hosting-Anbieter, Plattformen,
+    Suchmaschinen und Anbieter von Datensätzen oder Modellen, etwa nach
+    Artikel 16 der Verordnung (EU) 2022/2065 (Gesetz über digitale
+    Dienste) oder 17 U.S.C. § 512.
+
+(2) Wer eine Kopie des Projekts entgegen dieser Lizenz besitzt, muss sie
+    unverzüglich löschen, jedenfalls auf Verlangen.
+
+
+§ 23  Kein Verzicht
+
+(1) Dass die Inhaber ein Recht nicht oder verspätet durchsetzen, ist kein
+    Verzicht auf dieses oder ein anderes Recht und begründet keine
+    Erlaubnis.
+
+(2) Ein Verzicht ist nur wirksam, wenn er § 17 Absatz 2 entspricht.
+
+
+---------------------------------------------------------------------------
+KAPITEL 9 - SCHLUSSBESTIMMUNGEN
+---------------------------------------------------------------------------
+
+§ 24  Änderungen dieser Lizenz
+
+(1) Die Inhaber können diese Lizenz jederzeit ändern, ersetzen oder
+    zurückziehen. Es gilt jeweils die im Repository enthaltene Fassung ab
+    dem Zeitpunkt ihrer Veröffentlichung.
+
+(2) Keine Änderung begründet für Sie ein Recht für die Vergangenheit.
+    Eine Erlaubnis nach § 17 kann nur in der dort vorgeschriebenen Form
+    erteilt werden, niemals allein durch eine Änderung dieser Lizenz.
+
+
+§ 25  Salvatorische Klausel
+
+(1) Ist oder wird eine Bestimmung dieser Lizenz ganz oder teilweise
+    unwirksam oder undurchsetzbar, bleiben die übrigen Bestimmungen
+    wirksam.
+
+(2) Eine unwirksame oder undurchsetzbare Bestimmung ist so zu verstehen,
+    wie es ihrem Zweck am nächsten kommt und wirksam ist. Die
+    Unwirksamkeit einer Bestimmung gibt Ihnen in keinem Fall ein Recht;
+    soweit diese Lizenz nicht gilt, bleiben alle Rechte kraft Gesetzes
+    vorbehalten.
+
+
+§ 26  Auslegung
+
+(1) Überschriften, das Inhaltsverzeichnis, die Zusammenfassung und die
+    Anhänge dienen der Orientierung. Im Zweifel gehen die Regelungen in
+    §§ 1 bis 28 vor.
+
+(2) Wörter wie "einschließlich", "insbesondere" und "etwa" leiten
+    Beispiele ein und schränken die allgemeineren Wörter davor nicht ein.
+
+(3) Diese Lizenz ist als Ganzes und im Licht ihres Zwecks auszulegen, alle
+    Rechte am Projekt den Inhabern vorzubehalten.
+
+
+§ 27  Sprachfassungen
+
+(1) Diese Lizenz wird auf Englisch (Teil A) und auf Deutsch (Teil B)
+    veröffentlicht.
+
+(2) Maßgeblich ist die englische Fassung. Die deutsche Fassung ist eine
+    Übersetzung zur Erleichterung. Bei Abweichungen geht die englische
+    Fassung vor.
+
+
+§ 28  Anwendbares Recht
+
+(1) Diese Lizenz enthält keine Rechtswahl.
+
+(2) Bestehen, Umfang und Verletzung der in dieser Lizenz vorbehaltenen
+    Rechte richten sich nach dem Recht des Staates, für den Schutz
+    beansprucht wird (vgl. Artikel 8 Absatz 1 der Verordnung (EG)
+    Nr. 864/2007, "Rom II", und Artikel 5 Absatz 2 der Berner
+    Übereinkunft).
+
+
+---------------------------------------------------------------------------
+ANHANG B1 - ÜBERSICHT ÜBER DIE VORBEHALTENEN RECHTE
+---------------------------------------------------------------------------
+
+Diese Übersicht erklärt in einfachen Worten, welche Rechte das Gesetz den
+Inhabern gibt und wie diese Lizenz sie behandelt. Sie dient nur der
+Information; maßgeblich sind §§ 1 bis 28. Gesetzliche Vorschriften werden
+zusammengefasst, nicht zitiert.
+
+Urheberrechtsgesetz (UrhG)
+
+  § 2        Geschützte Werke, einschließlich Computerprogrammen. Code,
+             Texte und Medien des Projekts können geschützte Werke sein.
+  § 4        Sammelwerke und Datenbankwerke. Geregelt in § 8.
+  § 7        Urheber ist der Schöpfer des Werkes. Die Inhaber sind die
+             Schöpfer des Projekts.
+  § 8        Miturheber. Geregelt in § 3.
+  § 12       Veröffentlichungsrecht. Geregelt in § 9.
+  § 13       Anerkennung der Urheberschaft, auch unter Pseudonym.
+             Geregelt in § 9.
+  § 14       Schutz vor Entstellung. Geregelt in § 9.
+  § 15       Verwertungsrechte allgemein: Vervielfältigung, Verbreitung,
+             öffentliche Wiedergabe. Vorbehalten durch § 5 und § 6.
+  § 16       Vervielfältigungsrecht. Vorbehalten: § 6 Abs. 1 Buchst. a
+             bis c.
+  § 17       Verbreitungsrecht. Vorbehalten: § 6 Abs. 1 Buchst. k bis m.
+  § 19a      Recht der öffentlichen Zugänglichmachung. Vorbehalten: § 6
+             Abs. 1 Buchst. k.
+  § 23       Bearbeitungen und Umgestaltungen. Vorbehalten: § 6 Abs. 1
+             Buchst. g bis j.
+  § 29       Das Urheberrecht selbst ist nicht übertragbar. Bedeutsam für
+             § 16.
+  § 31       Nutzungsrechte. Keines wird eingeräumt: § 5 Abs. 3.
+  § 44a      Vorübergehende Vervielfältigungshandlungen. Zwingend: § 12.
+  § 44b      Text und Data Mining. Vorbehalten: § 13.
+  § 51       Zitate. Zwingend in seinen Grenzen: § 12.
+  §§ 60a ff. Unterricht, Forschung und ähnliche Nutzungen. Zwingend in
+             ihren Grenzen: § 12.
+  § 60d      Text und Data Mining für die wissenschaftliche Forschung.
+             Kann nicht vorbehalten werden: § 13 Abs. 4.
+  §§ 69a ff. Besondere Bestimmungen für Computerprogramme. Geregelt in
+             § 7.
+  § 69c      Zustimmungsbedürftige Handlungen bei Programmen.
+             Vorbehalten: § 7 Abs. 2.
+  § 69d      Ausnahmen für zur Verwendung Berechtigte. Siehe § 7 Abs. 3
+             und 4.
+  § 69e      Dekompilierung zur Interoperabilität. Zwingend: § 7 Abs. 4.
+  §§ 87a ff. Rechte des Datenbankherstellers. Vorbehalten: § 8.
+  § 95a      Schutz technischer Maßnahmen. § 6 Abs. 1 Buchst. s.
+  § 95c      Schutz der zur Rechtewahrnehmung notwendigen Informationen.
+             § 6 Abs. 1 Buchst. p.
+  § 97       Unterlassung und Schadensersatz. § 21.
+  § 97a      Abmahnung. § 21.
+  § 98       Vernichtung und Rückruf. § 21.
+  § 101      Auskunftsanspruch. § 21.
+  §§ 106 ff. Strafvorschriften. § 21 Abs. 2.
+
+Weiteres deutsches Recht
+
+  § 12 BGB        Namensrecht. § 10.
+  §§ 521, 524 BGB Haftung bei unentgeltlicher Zuwendung. § 20 Abs. 3.
+  § 5 MarkenG     Werktitel und Unternehmenskennzeichen. § 10.
+
+Recht der Europäischen Union
+
+  Richtlinie 2001/29/EG   Urheberrecht in der Informationsgesellschaft.
+  Richtlinie 2009/24/EG   Rechtsschutz von Computerprogrammen. § 7.
+  Richtlinie 96/9/EG      Rechtsschutz von Datenbanken. § 8.
+  Richtlinie (EU) 2019/790 Urheberrecht im digitalen Binnenmarkt,
+                          Artikel 3 und 4 zu Text und Data Mining. § 13.
+  Verordnung (EU) 2024/1689 KI-Verordnung, Artikel 53 Absatz 1
+                          Buchstabe c. § 14 Abs. 2.
+  Verordnung (EU) 2022/2065 Gesetz über digitale Dienste, Artikel 16.
+                          § 22.
+  Verordnung (EG) Nr. 864/2007 Rom II, Artikel 8. § 28.
+
+Internationales und sonstiges Recht
+
+  Berner Übereinkunft zum Schutz von Werken der Literatur und Kunst.
+  17 U.S.C. § 106 (ausschließliche Rechte), §§ 501 ff.
+  (Rechtsverletzung), § 512 (Meldungen an Diensteanbieter), § 1202
+  (Informationen zur Rechteverwaltung).
+
+
+---------------------------------------------------------------------------
+ANHANG B2 - HÄUFIGE FRAGEN
+---------------------------------------------------------------------------
+
+Die folgenden Antworten erläutern diese Lizenz. Sie ändern sie nicht.
+
+F: Darf ich das Repository klonen, um mir den Code auf meinem Rechner
+   anzusehen?
+A: Nein. Das Ansehen auf GitHub ist aufgrund der GitHub-Bedingungen
+   möglich (§ 11). Das Kopieren auf Ihren Rechner ist nicht erlaubt (§ 6
+   Abs. 1 Buchst. a, § 11 Abs. 3 Buchst. b).
+
+F: Darf ich den Code nur zum Ausprobieren ausführen?
+A: Nein (§ 6 Abs. 1 Buchst. d).
+
+F: Darf ich das Projekt zum Lernen, für die Schule oder das Studium
+   nutzen?
+A: Nein. "Education" in der Beschreibung des Repositorys bezieht sich nur
+   auf das eigene Lernen der Inhaber (§ 18 Abs. 1 Buchst. c). Gesetzliche
+   Schranken für Unterricht und Forschung gelten nur in ihren
+   gesetzlichen Grenzen (§ 12).
+
+F: Darf ich einen kleinen Ausschnitt oder eine einzelne Funktion
+   kopieren?
+A: Nein. Das Verbot gilt für jeden noch so kleinen Teil (§ 6 Abs. 3).
+
+F: Darf ich das Repository forken?
+A: Die GitHub-Bedingungen erlauben das Forken auf GitHub. Der Fork bleibt
+   dieser Lizenz vollständig unterworfen. Sie dürfen ihn weder ändern
+   noch nutzen noch außerhalb von GitHub verwenden (§ 11 Abs. 3 und 4).
+
+F: Darf ich einen Pull Request oder ein Issue eröffnen, um zu helfen?
+A: Bitte nicht. Beiträge werden nicht angenommen (§ 15). Wer trotzdem
+   etwas einreicht, erhält keine Rechte und keine Nennung (§ 16).
+
+F: Darf ich den Code verwenden, um ein KI-Modell zu trainieren oder zu
+   befragen?
+A: Nein (§ 13, § 14). Text und Data Mining ist ausdrücklich vorbehalten.
+
+F: Darf ich über das Projekt schreiben oder darauf verlinken?
+A: Das Verlinken des Repositorys verbietet diese Lizenz nicht. Zitieren
+   ist nur in den Grenzen des zwingenden Rechts möglich (§ 12).
+
+F: Ich habe einen der Inhaber gefragt, und er hat zugestimmt. Reicht das?
+A: Nein. Die Erlaubnis muss von beiden Inhabern kommen, im Voraus und
+   schriftlich (§ 17).
+
+F: Auf meine Anfrage hat niemand geantwortet. Darf ich loslegen?
+A: Nein. Schweigen ist niemals eine Erlaubnis (§ 18 Abs. 1 Buchst. d).
+
+F: In der Lizenz steht nichts zu dem, was ich vorhabe. Ist es erlaubt?
+A: Nein. Alles, was nicht ausdrücklich erlaubt ist, ist verboten (§ 6
+   Abs. 2, § 18 Abs. 2).
+
+F: Was passiert, wenn ich das Projekt trotzdem nutze?
+A: Die Inhaber können Unterlassung, Schadensersatz, Vernichtung von
+   Kopien und Kostenersatz verlangen (§ 21) und die Entfernung von Kopien
+   veranlassen (§ 22).
+
+
+---------------------------------------------------------------------------
+ANHANG B3 - MASCHINENLESBARER VORBEHALT
+---------------------------------------------------------------------------
+
+Der maschinenlesbare Vorbehalt nach § 13 und § 14 ist in Anhang A3
+enthalten. Er gilt für jede Datei und jede Kopie des Projekts.
+
+
+===========================================================================
+                          END OF LICENSE / ENDE DER LIZENZ
+===========================================================================
