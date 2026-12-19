@@ -1,134 +1,132 @@
-# Datalib – Datenverwaltung im Browser
+# Datalib – Data management in the browser
 
-Datalib speichert strukturierte Datensätze (zum Beispiel Kunden, Projekte oder
-Inventar) in einer lokalen SQLite-Datenbank. Man startet es mit **einem
-Befehl**. Danach öffnet sich eine Weboberfläche im Browser, und Kollegen im
-selben Netzwerk können sich mit einem **Login-Code** anmelden.
+Datalib stores structured records (for example customers, projects or
+inventory) in a local SQLite database. You start it with **one command**. A
+web interface then opens in the browser, and colleagues on the same network
+can sign in with a **login code**.
 
-**Proprietäres Projekt:** Diese Anleitung richtet sich an die Inhaber des
-Projekts und an Personen mit der nach der [LICENSE](LICENSE) erforderlichen
-Erlaubnis. Diese README erteilt keine Erlaubnis zur Nutzung oder Weitergabe.
+**Proprietary project:** These instructions are for the owners of the project
+and for people who have the permission the [LICENSE](LICENSE) requires. This
+README grants no permission to use or distribute the project.
 
-## Schnellstart
+## Quick start
 
-Voraussetzung ist **Python 3.10 oder neuer**
-([python.org/downloads](https://www.python.org/downloads/)). Beim ersten Start
-wird außerdem eine Internetverbindung gebraucht, um die Pakete herunterzuladen.
+You need **Python 3.10 or newer**
+([python.org/downloads](https://www.python.org/downloads/)). The first start
+also needs an internet connection to download the packages.
 
 | System | Start |
 | --- | --- |
-| Windows | `start.bat` doppelklicken, oder im Terminal `py start.py` |
-| macOS / Linux | `./start.sh`, oder `python3 start.py` |
+| Windows | Double-click `start.bat`, or run `.\start.bat` in PowerShell |
+| macOS / Linux | `./start.sh`, or `python3 start.py` |
 
-Beim **ersten Start** richtet Datalib automatisch eine eigene Python-Umgebung
-(`.venv`) ein und lädt die festgelegten Paketversionen aus
-[requirements.txt](requirements.txt) herunter. Das dauert einmalig etwa 10 bis
-60 Sekunden. Spätere Starts gehen sofort.
+On the **first start** Datalib sets up its own Python environment (`.venv`)
+and downloads the pinned package versions from
+[requirements.txt](requirements.txt). This takes about 10 to 60 seconds, once.
+Later starts are immediate.
 
-Danach erscheint im Terminal:
+The terminal then shows:
 
 ```text
 ================================================================
-  DATALIB - Datenverwaltung laeuft
+  DATALIB - data management is running
 ================================================================
 
-  LOGIN-CODE:   K7P2-Q9XM
+  LOGIN CODE:   K7P2-Q9XM
 
-  Auf diesem Rechner:   http://localhost:8765
-  Fuer Kollegen im Netzwerk:
+  On this computer:     http://localhost:8765
+  For colleagues on the network:
                         http://192.168.1.20:8765
 ...
 ```
 
-- **Auf dem eigenen Rechner** öffnet sich der Browser automatisch, und man ist
-  sofort angemeldet.
-- **Kollegen** öffnen die angezeigte Netzwerk-Adresse und melden sich mit ihrem
-  Namen und dem Login-Code an.
-- **Beenden:** `Strg+C` (macOS: `Ctrl+C`) im Terminal-Fenster.
+- **On your own computer** the browser opens automatically and you are signed
+  in right away.
+- **Colleagues** open the network address shown and sign in with their name
+  and the login code.
+- **Stop:** press `Ctrl+C` in the terminal window.
 
-Bei jedem Start gibt es einen neuen Login-Code. Alle bisherigen Anmeldungen
-enden dann.
+Every start creates a new login code. All earlier sign-ins end then.
 
-## Funktionen
+## Features
 
-- **Sammlungen** (z. B. „Kunden“) mit Anzahl der Einträge und Suche.
-- **Datensätze** anlegen, bearbeiten und löschen. Der Editor hat Felder mit
-  Typen (Text, Zahl, Ja/Nein, Leer, Liste/Objekt) oder einen JSON-Modus.
-- **Suche** über IDs und Inhalte, mit Seiten zu je 50 Einträgen.
-- **Gleichzeitiges Arbeiten:** Hat jemand einen Datensatz geändert, während du
-  ihn bearbeitest, wird nichts überschrieben. Datalib zeigt den aktuellen Stand
-  und du speicherst erneut.
-- **Import und Export** als JSON oder CSV (CSV ist für Excel geeignet und gegen
-  Formel-Einschleusung geschützt).
-- **Aktivitätsprotokoll:** wer wann was angelegt, geändert, gelöscht,
-  importiert oder exportiert hat.
-- Die Ansicht aktualisiert sich alle 10 Sekunden selbst. Oben steht, wer gerade
-  ebenfalls online ist.
+- **Collections** (for example "Customers") with record counts and a filter.
+- **Records** can be created, edited and deleted. The editor has typed fields
+  (Text, Number, Yes/No, Empty, List/Object) or a JSON mode.
+- **Search** across IDs and contents, with pages of 50 records.
+- **Working at the same time:** if someone changes a record while you are
+  editing it, nothing is overwritten. Datalib shows the current version and
+  you save again.
+- **Import and export** as JSON or CSV (the CSV works in Excel and is
+  protected against formula injection).
+- **Activity log:** who created, changed, deleted, imported or exported what,
+  and when.
+- The view refreshes itself every 10 seconds. The top bar shows who else is
+  online.
 
-Die Regeln für Datensätze sind dieselben wie in der Python-Bibliothek: Eine ID
-ist innerhalb ihrer Sammlung eindeutig, und ein Datensatz ist ein JSON-Objekt.
-Siehe [DATA_MANAGEMENT.md](DATA_MANAGEMENT.md).
+The rules for records are the same as in the Python library: an ID is unique
+within its collection, and a record is a JSON object. See
+[DATA_MANAGEMENT.md](DATA_MANAGEMENT.md).
 
-## Optionen
+## Options
 
-Alle Optionen gehen an `start.py`, `start.bat` und `start.sh`:
+All options work with `start.py`, `start.bat` and `start.sh`:
 
-| Option | Umgebungsvariable | Wirkung |
+| Option | Environment variable | Effect |
 | --- | --- | --- |
-| `--port 9000` | `DATALIB_PORT` | Anderer Port (Standard 8765; ist er belegt, wird der nächste freie genommen). |
-| `--local` | `DATALIB_LOCAL=1` | Nur von diesem Rechner erreichbar, nicht aus dem Netzwerk. |
-| `--code ABCD-2345` | `DATALIB_ACCESS_CODE` | Fester Login-Code statt eines neuen bei jedem Start (mindestens 6 Zeichen). |
-| `--data-dir PFAD` | `DATALIB_DATA_DIR` | Ordner für Datenbank, Sicherungen und Logs (Standard `./data`). |
-| `--no-browser` | `DATALIB_NO_BROWSER=1` | Browser nicht automatisch öffnen (z. B. auf einem Server). |
+| `--port 9000` | `DATALIB_PORT` | Use another port (default 8765; if it is taken, the next free one is used). |
+| `--local` | `DATALIB_LOCAL=1` | Only reachable from this computer, not from the network. |
+| `--code ABCD-2345` | `DATALIB_ACCESS_CODE` | Fixed login code instead of a new one on every start (at least 6 characters). |
+| `--data-dir PATH` | `DATALIB_DATA_DIR` | Folder for the database, backups and logs (default `./data`). |
+| `--no-browser` | `DATALIB_NO_BROWSER=1` | Do not open the browser automatically (for example on a server). |
 
-`python start.py --help` zeigt alle Optionen.
+`python start.py --help` lists all options.
 
-## Daten, Sicherungen und Logs
+## Data, backups and logs
 
-Alles liegt im Ordner `data/` neben `start.py`:
+Everything is stored in the `data/` folder next to `start.py`:
 
-- `data/datalib.db`: die Datenbank.
-- `data/backups/`: Bei jedem Start wird automatisch eine Sicherung angelegt.
-  Die 20 neuesten werden behalten. Zum Wiederherstellen Datalib beenden und
-  eine Sicherung als `data/datalib.db` zurückkopieren.
-- `data/logs/datalib.log`: Anmeldungen, Fehlversuche und Server-Ereignisse.
+- `data/datalib.db`: the database.
+- `data/backups/`: a backup is made automatically on every start, and the 20
+  newest are kept. To restore one, stop Datalib and copy a backup back to
+  `data/datalib.db`.
+- `data/logs/datalib.log`: sign-ins, failed attempts and server events.
 
-Der Ordner `data/` ist per `.gitignore` von Git ausgeschlossen. Committe keine
-Datenbanken mit personenbezogenen Daten.
+The `data/` folder is excluded from Git by `.gitignore`. Do not commit
+databases that contain personal data.
 
-## Sicherheit
+## Security
 
-- Ohne gültigen Login-Code ist nichts erreichbar außer einer Statusseite
+- Without a valid login code nothing is reachable except a status endpoint
   (`/api/health`).
-- Nach 5 falschen Codes wird die jeweilige Adresse für 5 Minuten gesperrt.
-- Die Anmeldung läuft über ein Cookie, das für Skripte unzugänglich ist
-  (HttpOnly, SameSite=Strict). Anfragen von fremden Webseiten werden
-  abgewiesen. Inhalte werden nie als HTML ausgeführt.
-- Die Verbindung im Netzwerk ist **unverschlüsselt (HTTP)**. Nutze Datalib
-  daher nur in vertrauenswürdigen Netzen (Firmen-LAN, VPN) und nicht in
-  offenen WLANs. Wer im selben Netz mitschneidet, könnte den Code sehen.
-- Wer den Code hat, darf alles lesen und ändern. Es gibt keine
-  unterschiedlichen Rechte pro Person.
+- After 5 wrong codes, that address is locked out for 5 minutes.
+- Sign-in uses a cookie that scripts cannot read (HttpOnly, SameSite=Strict).
+  Requests from other websites are rejected. Stored content is never run as
+  HTML.
+- The network connection is **not encrypted (HTTP)**. Only use Datalib on
+  trusted networks (company LAN, VPN), not on open Wi-Fi. Anyone listening on
+  the same network could see the code.
+- Anyone with the code can read and change everything. There are no
+  per-person permissions.
 
-## Fehlerbehebung
+## Troubleshooting
 
-- **Kollegen können nicht verbinden:** In der Firewall des startenden Rechners
-  Python bzw. den Port erlauben. Unter Windows fragt die Firewall beim ersten
-  Start meist selbst nach; dann „Private Netzwerke“ zulassen. Beide Rechner
-  müssen im selben Netzwerk sein.
-- **„Python-Umgebung konnte nicht erstellt werden“ (Linux):**
-  `sudo apt install python3-venv` (bzw. das in der Meldung genannte Paket),
-  dann erneut starten.
-- **Pakete werden nicht geladen (Firmen-Proxy):** Die Umgebungsvariablen
-  `HTTPS_PROXY` und `HTTP_PROXY` setzen und erneut starten.
-- **Neu installieren:** Den Ordner `.venv` löschen und neu starten. Die Daten in
-  `data/` bleiben dabei erhalten.
-- **„Zu viele falsche Versuche“:** 5 Minuten warten oder Datalib neu starten.
+- **Colleagues cannot connect:** allow Python or the port in the firewall of
+  the computer that runs Datalib. On Windows the firewall usually asks on the
+  first start; allow "Private networks" there. Both computers must be on the
+  same network.
+- **"Could not create the Python environment" (Linux):**
+  `sudo apt install python3-venv` (or the package named in the message), then
+  start again.
+- **Packages do not download (company proxy):** set the `HTTPS_PROXY` and
+  `HTTP_PROXY` environment variables and start again.
+- **Reinstall:** delete the `.venv` folder and start again. The data in
+  `data/` is kept.
+- **"Too many wrong attempts":** wait 5 minutes or restart Datalib.
 
-## Python-Bibliothek und Demo
+## Python library and demo
 
-Die Bibliothek funktioniert weiterhin ohne Weboberfläche und ohne zusätzliche
-Pakete:
+The library still works without the web interface and without extra packages:
 
 ```python
 from datalib import DataStore
@@ -141,7 +139,7 @@ with DataStore("inventory.db") as db:
     db.delete("items", "001")
 ```
 
-Die Terminal-Demo mit Beispieldaten: `python -m datalib`.
+The terminal demo with sample data: `python -m datalib`.
 
 ## Tests
 
@@ -149,23 +147,24 @@ Die Terminal-Demo mit Beispieldaten: `python -m datalib`.
 python -m unittest discover -s tests -v
 ```
 
-Ohne die Web-Pakete laufen nur die Bibliothekstests, die Web-Tests werden
-übersprungen. Alle Tests, mit der von `start.py` angelegten Umgebung:
+Without the web packages only the library tests run; the web tests are
+skipped. To run all tests with the environment that `start.py` creates:
 
 ```sh
 .venv/bin/python -m pip install -r requirements-dev.txt
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-Unter Windows heißt der Pfad `.venv\Scripts\python`.
+On Windows the path is `.venv\Scripts\python`.
 
-## Projektstruktur
+## Project layout
 
-- [start.py](start.py), `start.bat`, `start.sh`: Start mit einem Befehl.
-- [datalib/storage.py](datalib/storage.py): SQLite-Speicher.
-- [datalib/web/](datalib/web/): Webserver, Login-Code und Oberfläche.
-- [datalib/__main__.py](datalib/__main__.py): Terminal-Demo.
-- [tests/](tests/): automatische Tests.
-- [requirements.txt](requirements.txt): feste Paketversionen der Weboberfläche.
-- [DATA_MANAGEMENT.md](DATA_MANAGEMENT.md): API und Datenregeln.
-- [LICENSE](LICENSE): proprietäre Lizenz.
+- [start.py](start.py), `start.bat`, `start.sh`: one-command start.
+- [datalib/storage.py](datalib/storage.py): SQLite storage.
+- [datalib/web/](datalib/web/): web server, login code and interface.
+- [datalib/__main__.py](datalib/__main__.py): terminal demo.
+- [tests/](tests/): automated tests.
+- [requirements.txt](requirements.txt): pinned package versions for the web
+  interface.
+- [DATA_MANAGEMENT.md](DATA_MANAGEMENT.md): API and data rules.
+- [LICENSE](LICENSE): proprietary license.

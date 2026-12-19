@@ -45,7 +45,7 @@ class CollectionAndQueryTests(unittest.TestCase):
     def setUp(self):
         self.db = DataStore()
         for i in range(1, 8):
-            self.db.create("users", f"u{i}", {"name": f"Person {i}", "city": "Köln" if i % 2 else "Bonn"})
+            self.db.create("users", f"u{i}", {"name": f"Person {i}", "city": "Cologne" if i % 2 else "Bonn"})
         self.db.create("items", "a", {"name": "Lamp"})
 
     def tearDown(self):

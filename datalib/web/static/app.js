@@ -44,12 +44,12 @@ function formatTime(iso) {
   if (!iso) return "–";
   const date = new Date(iso);
   if (Number.isNaN(date.getTime())) return iso;
-  return date.toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" });
+  return date.toLocaleString("en-GB", { dateStyle: "short", timeStyle: "short" });
 }
 
 function preview(value) {
-  if (value === null) return el("span", { class: "null", text: "leer" });
-  if (typeof value === "boolean") return value ? "Ja" : "Nein";
+  if (value === null) return el("span", { class: "null", text: "empty" });
+  if (typeof value === "boolean") return value ? "Yes" : "No";
   if (typeof value === "object") return JSON.stringify(value);
   return String(value);
 }
@@ -67,27 +67,27 @@ function showError(target, message) {
 }
 
 const ERROR_TEXT = {
-  wrong_code: "Der Login-Code ist falsch.",
-  duplicate: "Diese ID gibt es in der Sammlung schon. Wähle eine andere ID oder bearbeite den bestehenden Datensatz.",
-  not_found: "Der Datensatz existiert nicht mehr. Vielleicht hat ihn jemand gelöscht.",
-  conflict: "Jemand anderes hat diesen Datensatz inzwischen geändert.",
-  too_large: "Die Datei ist zu groß (maximal 10 MB).",
-  csrf: "Die Anfrage wurde aus Sicherheitsgründen abgelehnt. Bitte lade die Seite neu.",
+  wrong_code: "The login code is wrong.",
+  duplicate: "This ID already exists in the collection. Choose another ID or edit the existing record.",
+  not_found: "The record no longer exists. Someone may have deleted it.",
+  conflict: "Someone else has changed this record in the meantime.",
+  too_large: "The file is too large (10 MB at most).",
+  csrf: "The request was rejected for security reasons. Please reload the page.",
 };
 
 function describeError(error) {
   if (error.code === "locked") {
     const minutes = Math.max(1, Math.ceil((error.body.retry_after || 60) / 60));
-    return `Zu viele falsche Versuche. Bitte warte etwa ${minutes} Minute(n).`;
+    return `Too many wrong attempts. Please wait about ${minutes} minute(s).`;
   }
-  if (error.code === "network") return "Keine Verbindung zum Server. Läuft Datalib noch?";
+  if (error.code === "network") return "No connection to the server. Is Datalib still running?";
   if (ERROR_TEXT[error.code]) return ERROR_TEXT[error.code];
-  return error.message || "Unbekannter Fehler.";
+  return error.message || "Unknown error.";
 }
 
 class ApiError extends Error {
   constructor(status, body) {
-    super((body && body.detail) || `Fehler ${status}`);
+    super((body && body.detail) || `Error ${status}`);
     this.status = status;
     this.code = (body && body.error) || "error";
     this.body = body || {};
@@ -151,7 +151,7 @@ async function showApp() {
 
 function updateOnline() {
   const others = (state.me.online || []).filter((name) => name !== state.me.name);
-  $("online").textContent = others.length ? `Ebenfalls online: ${others.join(", ")}` : "";
+  $("online").textContent = others.length ? `Also online: ${others.join(", ")}` : "";
 }
 
 /* ---------------------------------------------------------- collections */
@@ -233,14 +233,14 @@ function columnsFor(items) {
 function renderRecords() {
   const columns = columnsFor(state.items);
   const collection = state.collections.find((c) => c.name === state.current);
-  const metaParts = [`${state.total} Datensätze${state.search ? " gefunden" : ""}`];
-  if (collection && collection.updated_at) metaParts.push(`zuletzt geändert ${formatTime(collection.updated_at)}`);
+  const metaParts = [`${state.total} ${state.total === 1 ? "record" : "records"}${state.search ? " found" : ""}`];
+  if (collection && collection.updated_at) metaParts.push(`last changed ${formatTime(collection.updated_at)}`);
   $("collection-meta").textContent = metaParts.join(" · ");
 
   $("records-head").replaceChildren(el("tr", {},
     el("th", { text: "ID" }),
     columns.map((c) => el("th", { text: c })),
-    el("th", { text: "Geändert" }),
+    el("th", { text: "Changed" }),
     el("th", {})));
 
   const body = $("records-body");
@@ -255,29 +255,29 @@ function renderRecords() {
       }),
       el("td", { class: "small muted", text: `${formatTime(item.updated_at)}${item.updated_by ? " · " + item.updated_by : ""}` }),
       el("td", { class: "row-actions" },
-        el("button", { type: "button", class: "link", text: "Bearbeiten", onclick: () => openEditor(item) }),
-        el("button", { type: "button", class: "link danger-text", text: "Löschen", onclick: () => confirmDelete(item) }))));
+        el("button", { type: "button", class: "link", text: "Edit", onclick: () => openEditor(item) }),
+        el("button", { type: "button", class: "link danger-text", text: "Delete", onclick: () => confirmDelete(item) }))));
   }
 
   const empty = $("records-empty");
   empty.hidden = state.items.length > 0;
-  empty.textContent = state.search ? "Keine Treffer für diese Suche." : "Diese Sammlung ist leer.";
+  empty.textContent = state.search ? "No matches for this search." : "This collection is empty.";
 
   const from = state.total ? state.offset + 1 : 0;
   const to = Math.min(state.offset + PAGE_SIZE, state.total);
-  $("page-info").textContent = `${from}–${to} von ${state.total}`;
+  $("page-info").textContent = `${from}–${to} of ${state.total}`;
   $("page-prev").disabled = state.offset === 0;
   $("page-next").disabled = state.offset + PAGE_SIZE >= state.total;
 }
 
 async function confirmDelete(item) {
   const ok = await confirmDialog(
-    "Datensatz löschen?",
-    `„${item.id}“ wird aus „${state.current}“ gelöscht. Das lässt sich nicht rückgängig machen.`);
+    "Delete record?",
+    `“${item.id}” will be deleted from “${state.current}”. This cannot be undone.`);
   if (!ok) return;
   try {
     await api("DELETE", "/api/record?" + query({ collection: state.current, id: item.id }));
-    toast(`„${item.id}“ wurde gelöscht.`);
+    toast(`“${item.id}” was deleted.`);
   } catch (error) {
     if (error.status !== 401) toast(describeError(error), true);
   }
@@ -299,10 +299,10 @@ function confirmDialog(title, text) {
 
 const TYPES = [
   ["text", "Text"],
-  ["number", "Zahl"],
-  ["boolean", "Ja/Nein"],
-  ["null", "Leer"],
-  ["json", "Liste/Objekt"],
+  ["number", "Number"],
+  ["boolean", "Yes/No"],
+  ["null", "Empty"],
+  ["json", "List/Object"],
 ];
 
 function typeOf(value) {
@@ -316,10 +316,10 @@ function typeOf(value) {
 function valueInput(type, value) {
   if (type === "boolean") {
     return el("select", { class: "value" },
-      el("option", { value: "true", text: "Ja", selected: value === true }),
-      el("option", { value: "false", text: "Nein", selected: value !== true }));
+      el("option", { value: "true", text: "Yes", selected: value === true }),
+      el("option", { value: "false", text: "No", selected: value !== true }));
   }
-  if (type === "null") return el("input", { class: "value", disabled: true, placeholder: "leer" });
+  if (type === "null") return el("input", { class: "value", disabled: true, placeholder: "empty" });
   if (type === "json") {
     return el("textarea", { class: "value", rows: 2, spellcheck: "false",
       value: value === undefined ? "" : JSON.stringify(value, null, 2) });
@@ -330,14 +330,14 @@ function valueInput(type, value) {
 
 function addFieldRow(key = "", value = "") {
   const type = typeOf(value);
-  const select = el("select", { class: "type", "aria-label": "Typ" },
+  const select = el("select", { class: "type", "aria-label": "Type" },
     TYPES.map(([v, label]) => el("option", { value: v, text: label, selected: v === type })));
   const row = el("div", { class: "field-row" },
-    el("input", { class: "key", value: key, placeholder: "z. B. name", "aria-label": "Feldname" }),
+    el("input", { class: "key", value: key, placeholder: "e.g. name", "aria-label": "Field name" }),
     select,
     valueInput(type, value),
-    el("button", { type: "button", class: "ghost remove", title: "Feld entfernen",
-      "aria-label": "Feld entfernen", text: "✕", onclick: () => row.remove() }));
+    el("button", { type: "button", class: "ghost remove", title: "Remove field",
+      "aria-label": "Remove field", text: "✕", onclick: () => row.remove() }));
   select.addEventListener("change", () => {
     const old = row.querySelector(".value");
     let carried;
@@ -356,21 +356,21 @@ function readFields() {
     const key = row.querySelector(".key").value.trim();
     const type = row.querySelector(".type").value;
     const input = row.querySelector(".value");
-    const label = key || `Feld ${index + 1}`;
+    const label = key || `Field ${index + 1}`;
     if (!key) {
       if (type === "text" && input.value === "") return; // untouched empty row
-      throw new Error(`${label}: Bitte einen Feldnamen eingeben.`);
+      throw new Error(`${label}: please enter a field name.`);
     }
-    if (Object.prototype.hasOwnProperty.call(data, key)) throw new Error(`Der Feldname „${key}“ kommt doppelt vor.`);
+    if (Object.prototype.hasOwnProperty.call(data, key)) throw new Error(`The field name “${key}” appears twice.`);
     if (type === "text") data[key] = input.value;
     else if (type === "number") {
-      if (input.value.trim() === "" || !Number.isFinite(Number(input.value))) throw new Error(`„${key}“: Bitte eine gültige Zahl eingeben.`);
+      if (input.value.trim() === "" || !Number.isFinite(Number(input.value))) throw new Error(`“${key}”: please enter a valid number.`);
       data[key] = Number(input.value);
     } else if (type === "boolean") data[key] = input.value === "true";
     else if (type === "null") data[key] = null;
     else {
       try { data[key] = JSON.parse(input.value); } catch (_) {
-        throw new Error(`„${key}“: Kein gültiges JSON (z. B. ["a", "b"] oder {"x": 1}).`);
+        throw new Error(`“${key}”: not valid JSON (e.g. ["a", "b"] or {"x": 1}).`);
       }
     }
   });
@@ -380,10 +380,10 @@ function readFields() {
 function readJson() {
   let data;
   try { data = JSON.parse($("record-json").value || "{}"); } catch (error) {
-    throw new Error("Kein gültiges JSON: " + error.message);
+    throw new Error("Not valid JSON: " + error.message);
   }
   if (data === null || typeof data !== "object" || Array.isArray(data)) {
-    throw new Error("Die Daten müssen ein JSON-Objekt sein, z. B. {\"name\": \"Ada\"}.");
+    throw new Error("The data must be a JSON object, e.g. {\"name\": \"Ada\"}.");
   }
   return data;
 }
@@ -421,14 +421,14 @@ function openEditor(item, { newCollection = false } = {}) {
   $("tab-json").setAttribute("aria-selected", "false");
   showError("record-error", "");
 
-  $("record-dialog-title").textContent = item ? "Datensatz bearbeiten" : (newCollection ? "Neue Sammlung" : "Neuer Datensatz");
+  $("record-dialog-title").textContent = item ? "Edit record" : (newCollection ? "New collection" : "New record");
   $("record-collection").value = newCollection ? "" : state.current || "";
   $("record-collection").disabled = Boolean(item) || (!newCollection && Boolean(state.current));
   $("record-id").value = item ? item.id : "";
   $("record-id").disabled = Boolean(item);
   $("record-meta").textContent = item
-    ? `Version ${item.version} · erstellt ${formatTime(item.created_at)} · geändert ${formatTime(item.updated_at)}${item.updated_by ? " von " + item.updated_by : ""}`
-    : newCollection ? "Eine Sammlung entsteht mit ihrem ersten Datensatz." : "";
+    ? `Version ${item.version} · created ${formatTime(item.created_at)} · changed ${formatTime(item.updated_at)}${item.updated_by ? " by " + item.updated_by : ""}`
+    : newCollection ? "A collection is created with its first record." : "";
   fillFields(item ? item.data : {});
   $("record-dialog").showModal();
   (newCollection ? $("record-collection") : item ? $("field-rows").querySelector("input") : $("record-id"))?.focus();
@@ -446,17 +446,17 @@ async function saveRecord(event) {
   }
   const collection = $("record-collection").value.trim();
   const id = $("record-id").value.trim();
-  if (!collection) return showError("record-error", "Bitte einen Namen für die Sammlung eingeben.");
-  if (!id) return showError("record-error", "Bitte eine ID eingeben.");
+  if (!collection) return showError("record-error", "Please enter a name for the collection.");
+  if (!id) return showError("record-error", "Please enter an ID.");
 
   $("record-save").disabled = true;
   try {
     if (state.editing) {
       await api("PUT", "/api/record", { collection: state.editing.collection, id: state.editing.id, data, version: state.editing.version });
-      toast(`„${id}“ wurde gespeichert.`);
+      toast(`“${id}” was saved.`);
     } else {
       await api("POST", "/api/record", { collection, id, data });
-      toast(`„${id}“ wurde angelegt.`);
+      toast(`“${id}” was created.`);
     }
     $("record-dialog").close();
     await loadCollections();
@@ -467,8 +467,8 @@ async function saveRecord(event) {
       const current = error.body.current;
       state.editing.version = current.version;
       showError("record-error",
-        `${ERROR_TEXT.conflict} ${current.updated_by ? "Geändert von " + current.updated_by + ". " : ""}` +
-        "Der aktuelle Stand wurde geladen. Prüfe ihn und speichere erneut.");
+        `${ERROR_TEXT.conflict} ${current.updated_by ? "Changed by " + current.updated_by + ". " : ""}` +
+        "The current version has been loaded. Check it and save again.");
       if (state.editorMode === "json") $("record-json").value = JSON.stringify(current.data, null, 2);
       else fillFields(current.data);
     } else if (error.status !== 401) {
@@ -498,18 +498,18 @@ function openImport() {
 async function runImport(event) {
   event.preventDefault();
   const file = $("import-file").files[0];
-  if (!file) return showError("import-error", "Bitte eine Datei auswählen.");
+  if (!file) return showError("import-error", "Please choose a file.");
   if (file.size > 10 * 1024 * 1024) return showError("import-error", ERROR_TEXT.too_large);
   const name = file.name.toLowerCase();
   const format = name.endsWith(".csv") ? "csv" : name.endsWith(".json") ? "json" : null;
-  if (!format) return showError("import-error", "Bitte eine .json- oder .csv-Datei wählen.");
+  if (!format) return showError("import-error", "Please choose a .json or .csv file.");
   try {
     const content = await file.text();
     const result = await api("POST", "/api/import", {
       collection: state.current, format, content, mode: $("import-mode").value,
     });
     $("import-dialog").close();
-    toast(`Import fertig: ${result.created} neu, ${result.updated} überschrieben, ${result.skipped} übersprungen.`);
+    toast(`Import finished: ${result.created} new, ${result.updated} overwritten, ${result.skipped} skipped.`);
     await refreshAll();
   } catch (error) {
     if (error.status !== 401) showError("import-error", describeError(error));
@@ -519,8 +519,8 @@ async function runImport(event) {
 /* ------------------------------------------------------------- activity */
 
 const ACTION_TEXT = {
-  login: "angemeldet", logout: "abgemeldet", create: "angelegt", update: "geändert",
-  delete: "gelöscht", import: "importiert", export: "exportiert",
+  login: "signed in", logout: "signed out", create: "created", update: "changed",
+  delete: "deleted", import: "imported", export: "exported",
 };
 
 async function openActivity() {
@@ -536,7 +536,7 @@ async function openActivity() {
         el("td", { class: "cell", text: entry.collection || "" }),
         el("td", { class: "cell", text: entry.record_id || "" })));
     }
-    if (!entries.length) body.append(el("tr", {}, el("td", { colspan: 5, class: "empty", text: "Noch keine Aktivität." })));
+    if (!entries.length) body.append(el("tr", {}, el("td", { colspan: 5, class: "empty", text: "No activity yet." })));
     $("activity-dialog").showModal();
   } catch (error) {
     if (error.status !== 401) toast(describeError(error), true);
@@ -571,8 +571,8 @@ async function login(event) {
   showError("login-error", "");
   const name = $("login-name").value.trim();
   const code = $("login-code").value.trim();
-  if (!name) return showError("login-error", "Bitte gib deinen Namen ein.");
-  if (!code) return showError("login-error", "Bitte gib den Login-Code ein.");
+  if (!name) return showError("login-error", "Please enter your name.");
+  if (!code) return showError("login-error", "Please enter the login code.");
   $("login-submit").disabled = true;
   try {
     await api("POST", "/api/login", { name, code });
