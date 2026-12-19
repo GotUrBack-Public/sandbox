@@ -1,5 +1,18 @@
-"""Small, dependency-free SQLite record-management library."""
+"""Small SQLite record-management library with an optional web interface."""
 
-from .storage import DataStore, DuplicateRecordError, RecordNotFoundError
+import logging
 
-__all__ = ["DataStore", "DuplicateRecordError", "RecordNotFoundError"]
+from .storage import ConflictError, DataStore, DuplicateRecordError, RecordNotFoundError
+
+__version__ = "1.0.0"
+
+# Stay silent unless the application configures logging (the web server does).
+logging.getLogger("datalib").addHandler(logging.NullHandler())
+
+__all__ = [
+    "ConflictError",
+    "DataStore",
+    "DuplicateRecordError",
+    "RecordNotFoundError",
+    "__version__",
+]

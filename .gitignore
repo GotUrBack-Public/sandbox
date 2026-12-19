@@ -16,3 +16,6 @@ dist/
 *.sqlite-*
 *.sqlite3
 *.sqlite3-*
+
+# Data folder of the web interface (database, backups, logs)
+/data/

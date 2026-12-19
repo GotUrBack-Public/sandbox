@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sandbox-data-management"
-version = "0.1.0"
-description = "Local SQLite record-management library"
+version = "1.0.0"
+description = "Local SQLite record management with a browser interface for teams"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
@@ -13,8 +13,19 @@ classifiers = [
     "Private :: Do Not Upload",
 ]
 
+[project.optional-dependencies]
+# Exact versions are pinned in requirements.txt; start.py installs those.
+web = [
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+]
+
 [project.scripts]
 datalib-demo = "datalib.__main__:main"
+datalib-web = "datalib.web.server:main"
 
 [tool.setuptools]
-packages = ["datalib"]
+packages = ["datalib", "datalib.web"]
+
+[tool.setuptools.package-data]
+"datalib.web" = ["static/*"]
