@@ -1,1 +1,96 @@
+GotUrBack Proprietary License
+Version 1.0
 
+Copyright (c) 2026 the Owners, publishing as "GotUrBack-Public".
+All rights reserved.
+
+In short: this is not open source. You may not use, copy, modify, share or
+contribute to this project. GitHub's terms let you view it on GitHub; this
+License adds nothing to that. The terms below prevail over this summary.
+
+1. Definitions
+
+"Owners" means the two individuals who jointly create and own this project
+and publish it through the GitHub account "GotUrBack-Public".
+
+"Project" means everything contained at any time in the repository
+https://github.com/GotUrBack-Public/sandbox (even if that repository is
+renamed or moved), including source code, documentation, assets, data,
+configuration and commit history, in every branch, tag and version, and
+every copy or part of any of it, wherever located. Material owned by third
+parties is not part of the Project.
+
+2. All rights reserved
+
+All rights in the Project belong to the Owners and are reserved worldwide.
+This License grants no right to anyone, expressly, by implication or
+otherwise. Apart from section 3, no right arises from the repository being
+public or from its description, README, topics or any other statement. Any
+reference to "education" means the Owners' own learning only.
+
+Except as sections 3, 6 and 7 provide, no one but the Owners may use, run,
+copy, download, clone, modify, build upon, distribute, publish or otherwise
+exploit the Project, in any form, for any purpose, whether commercial,
+private or educational.
+
+This License is a notice of rights reserved under copyright and related
+laws. It applies whether or not you accept it.
+
+3. GitHub
+
+While the repository is public, the GitHub Terms of Service (currently
+section D) give GitHub and its affiliates the rights set out there, and give
+GitHub users a limited license to use, display, perform and fork the Project
+through the GitHub service as GitHub's functionality permits. This License
+respects those rights as far as those Terms validly require, and grants
+nothing more. Everything else stays prohibited, in particular any use
+outside the GitHub service, cloning or downloading for local use,
+modification and redistribution. A fork stays subject to this License and
+gives its holder no further right.
+
+4. No AI training, no text and data mining
+
+Except as sections 3 and 7 provide, no one may use the Project to train,
+fine-tune, evaluate or otherwise develop any artificial intelligence or
+machine-learning model, or to build any dataset for that purpose. The Owners
+expressly reserve all rights to use the Project for text and data mining,
+including under Article 4(3) of Directive (EU) 2019/790, section 44b(3) of
+the German Copyright Act (UrhG) and any similar law. The same reservation
+in machine-readable form:
+
+    tdm-reservation: 1
+
+5. No contributions
+
+Pull requests, patches, issues, suggestions and other submissions are not
+wanted and not accepted; the Owners may ignore, close or delete them. No
+submission makes its sender an author, co-owner or contributor of the
+Project or gives its sender any right, claim, credit or payment. Whoever
+submits material anyway allows the Owners, as far as applicable law permits,
+to use it freely and permanently without credit or payment, so that no
+submission can ever restrict the Owners.
+
+6. Permission
+
+Nobody is meant to receive permission. Permission is valid only if both
+Owners give it in advance, expressly and in writing; one Owner alone is not
+enough. Silence, inaction, a lack of response and the public availability of
+the repository are never permission.
+
+7. Rights you have by law
+
+Nothing in this License limits any right or exception that applicable law
+gives you and that cannot be waived or excluded.
+
+8. No warranty, no liability
+
+To the maximum extent permitted by applicable law, the Project is published
+"as is", without warranty of any kind, and the Owners are not liable for any
+damage arising from the Project or from any use of it.
+
+9. General
+
+This License does not limit what the Owners may do with the Project and
+places no obligation on them. Each Owner may enforce it as the law allows.
+If any part of it is invalid or unenforceable, the rest stays in force and
+no right is granted as a result.
