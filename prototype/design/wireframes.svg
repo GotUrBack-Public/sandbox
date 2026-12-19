@@ -1,0 +1,508 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2160" viewBox="0 0 1440 2160" font-family="Inter, DejaVu Sans, sans-serif"><title>Screen wireframes</title><desc>Seven desktop views and one phone layout. The shaded navigation item shows the current section.</desc>
+<rect x="0" y="0" width="1440" height="2160" rx="0" fill="#F5F7F9" stroke="none" stroke-width="1" />
+<text x="48" y="52" font-size="15" font-weight="600" fill="#536677" text-anchor="start">DATA MANAGEMENT LIBRARY     /     INTERFACE DESIGN</text>
+<text x="48" y="109" font-size="41" font-weight="600" fill="#2F3E4E" text-anchor="start">Screen wireframes</text>
+<text x="48" y="148" font-size="19" font-weight="400" fill="#536677" text-anchor="start">Seven desktop views and one phone layout. The shaded navigation item shows the current section.</text>
+<g transform="translate(48 200)">
+<text x="0" y="10" font-size="22" font-weight="600" fill="#2F3E4E" text-anchor="start">01    Dashboard</text>
+<text x="0" y="36" font-size="14" font-weight="400" fill="#536677" text-anchor="start">Check totals, then open a recent file or activity entry.</text>
+<g transform="translate(0 54)">
+<rect x="0" y="0" width="656" height="392" rx="12" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="1" y="1" width="126" height="390" rx="11" fill="#F5F7F9" stroke="none" stroke-width="1" />
+<text x="15" y="32" font-size="14" font-weight="600" fill="#2F3E4E" text-anchor="start">Data Library</text>
+<rect x="9" y="56" width="109" height="29" rx="5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="17" y="65" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="75" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Dashboard</text>
+<rect x="17" y="98" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="108" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Library</text>
+<rect x="17" y="131" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="141" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Upload</text>
+<rect x="17" y="164" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="174" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Collections</text>
+<rect x="17" y="197" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="207" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Search</text>
+<rect x="17" y="230" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="240" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Settings</text>
+<text x="16" y="331" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="start">Storage</text>
+<rect x="16" y="339" width="92" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="16" y="339" width="24" height="7" rx="3.5" fill="#536677" stroke="none" stroke-width="1" />
+<text x="16" y="372" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Sample User</text>
+<g transform="translate(146 0)">
+<text x="0" y="35" font-size="20" font-weight="600" fill="#2F3E4E" text-anchor="start">Dashboard</text>
+<rect x="368" y="13" width="122" height="27" rx="6" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="429.0" y="30.58" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="middle">Upload files</text>
+<rect x="0" y="58" width="156" height="70" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="12" y="81" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">Total datasets</text>
+<text x="12" y="113" font-size="21" font-weight="600" fill="#2F3E4E" text-anchor="start">12</text>
+<rect x="167" y="58" width="156" height="70" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="179" y="81" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">Recent uploads</text>
+<text x="179" y="113" font-size="21" font-weight="600" fill="#2F3E4E" text-anchor="start">6</text>
+<rect x="334" y="58" width="156" height="70" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="346" y="81" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">Storage used</text>
+<text x="346" y="113" font-size="21" font-weight="600" fill="#2F3E4E" text-anchor="start">7.6 MB</text>
+<text x="0" y="158" font-size="14" font-weight="600" fill="#2F3E4E" text-anchor="start">Recently uploaded</text>
+<rect x="0" y="170" width="156" height="99" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="1" y="171" width="154" height="39" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<path d="M7 204 l49.92 -21.450000000000003 35.88 12.48 24.96 -8.19 L149 204Z" fill="#D2DDE4"/>
+<rect x="130" y="178" width="17" height="17" rx="9" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="10" y="229" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Alpine Lake Survey</text>
+<text x="10" y="246" font-size="10.5" font-weight="400" fill="#536677" text-anchor="start">CSV  ·  644 KB</text>
+<rect x="10" y="253" width="32" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="46" y="253" width="44" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="167" y="170" width="156" height="99" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="168" y="171" width="154" height="39" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<path d="M174 204 l49.92 -21.450000000000003 35.88 12.48 24.96 -8.19 L316 204Z" fill="#D2DDE4"/>
+<rect x="297" y="178" width="17" height="17" rx="9" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="177" y="229" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Desert Climate Data</text>
+<text x="177" y="246" font-size="10.5" font-weight="400" fill="#536677" text-anchor="start">JSON  ·  729 KB</text>
+<rect x="177" y="253" width="32" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="213" y="253" width="44" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="334" y="170" width="156" height="99" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="335" y="171" width="154" height="39" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<path d="M341 204 l49.92 -21.450000000000003 35.88 12.48 24.96 -8.19 L483 204Z" fill="#D2DDE4"/>
+<rect x="464" y="178" width="17" height="17" rx="9" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="344" y="229" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Forest Biodiversity</text>
+<text x="344" y="246" font-size="10.5" font-weight="400" fill="#536677" text-anchor="start">CSV  ·  1 MB</text>
+<rect x="344" y="253" width="32" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="380" y="253" width="44" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="0" y="296" font-size="14" font-weight="600" fill="#2F3E4E" text-anchor="start">Recent activity</text>
+<rect x="0" y="307" width="490" height="1" rx="0.5" fill="#C6D0D8" stroke="none" stroke-width="1" />
+<text x="1" y="325" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Updated</text>
+<text x="160" y="325" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Alpine Lake Survey</text>
+<text x="487" y="325" font-size="12" font-weight="400" fill="#536677" text-anchor="end">Today</text>
+<rect x="0" y="340" width="490" height="1" rx="0.5" fill="#C6D0D8" stroke="none" stroke-width="1" />
+<text x="1" y="358" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Uploaded</text>
+<text x="160" y="358" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Desert Climate Data</text>
+<text x="487" y="358" font-size="12" font-weight="400" fill="#536677" text-anchor="end">Yesterday</text>
+</g>
+</g>
+</g>
+<g transform="translate(736 200)">
+<text x="0" y="10" font-size="22" font-weight="600" fill="#2F3E4E" text-anchor="start">02    Library</text>
+<text x="0" y="36" font-size="14" font-weight="400" fill="#536677" text-anchor="start">Browse all or starred datasets. Change the view without losing filters.</text>
+<g transform="translate(0 54)">
+<rect x="0" y="0" width="656" height="392" rx="12" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="1" y="1" width="126" height="390" rx="11" fill="#F5F7F9" stroke="none" stroke-width="1" />
+<text x="15" y="32" font-size="14" font-weight="600" fill="#2F3E4E" text-anchor="start">Data Library</text>
+<rect x="17" y="65" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="75" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Dashboard</text>
+<rect x="9" y="89" width="109" height="29" rx="5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="17" y="98" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="108" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Library</text>
+<rect x="17" y="131" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="141" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Upload</text>
+<rect x="17" y="164" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="174" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Collections</text>
+<rect x="17" y="197" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="207" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Search</text>
+<rect x="17" y="230" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="240" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Settings</text>
+<text x="16" y="331" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="start">Storage</text>
+<rect x="16" y="339" width="92" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="16" y="339" width="24" height="7" rx="3.5" fill="#536677" stroke="none" stroke-width="1" />
+<text x="16" y="372" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Sample User</text>
+<g transform="translate(146 0)">
+<text x="0" y="35" font-size="20" font-weight="600" fill="#2F3E4E" text-anchor="start">Library</text>
+<rect x="368" y="13" width="122" height="27" rx="6" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="429.0" y="30.58" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="middle">Upload files</text>
+<text x="0" y="64" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">All datasets   12</text>
+<text x="141" y="64" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Starred</text>
+<rect x="0" y="71" width="109" height="3" rx="1.5" fill="#536677" stroke="none" stroke-width="1" />
+<rect x="0" y="85" width="238" height="30" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="12" y="105" font-size="12" font-weight="400" fill="#536677" text-anchor="start">Search datasets…</text>
+<rect x="246" y="85" width="64" height="30" rx="6" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="278.0" y="103.74" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="middle">Filters</text>
+<rect x="318" y="85" width="94" height="30" rx="6" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="365.0" y="103.74" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="middle">Newest first</text>
+<rect x="420" y="85" width="70" height="30" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<text x="455.0" y="103.74" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="middle">Grid / List</text>
+<rect x="0" y="128" width="156" height="112" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="1" y="129" width="154" height="52" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<path d="M7 175 l49.92 -28.6 35.88 16.64 24.96 -10.92 L149 175Z" fill="#D2DDE4"/>
+<rect x="130" y="136" width="17" height="17" rx="9" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="10" y="200" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Alpine Lake Survey</text>
+<text x="10" y="217" font-size="10.5" font-weight="400" fill="#536677" text-anchor="start">CSV  ·  644 KB</text>
+<rect x="10" y="224" width="32" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="46" y="224" width="44" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="167" y="128" width="156" height="112" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="168" y="129" width="154" height="52" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<path d="M174 175 l49.92 -28.6 35.88 16.64 24.96 -10.92 L316 175Z" fill="#D2DDE4"/>
+<rect x="297" y="136" width="17" height="17" rx="9" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="177" y="200" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Desert Climate Data</text>
+<text x="177" y="217" font-size="10.5" font-weight="400" fill="#536677" text-anchor="start">JSON  ·  729 KB</text>
+<rect x="177" y="224" width="32" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="213" y="224" width="44" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="334" y="128" width="156" height="112" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="335" y="129" width="154" height="52" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<path d="M341 175 l49.92 -28.6 35.88 16.64 24.96 -10.92 L483 175Z" fill="#D2DDE4"/>
+<rect x="464" y="136" width="17" height="17" rx="9" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="344" y="200" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Forest Biodiversity</text>
+<text x="344" y="217" font-size="10.5" font-weight="400" fill="#536677" text-anchor="start">CSV  ·  1 MB</text>
+<rect x="344" y="224" width="32" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="380" y="224" width="44" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="0" y="250" width="156" height="112" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="1" y="251" width="154" height="52" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<path d="M7 297 l49.92 -28.6 35.88 16.64 24.96 -10.92 L149 297Z" fill="#D2DDE4"/>
+<rect x="130" y="258" width="17" height="17" rx="9" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="10" y="322" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Ocean Currents</text>
+<text x="10" y="339" font-size="10.5" font-weight="400" fill="#536677" text-anchor="start">JSON  ·  1.4 MB</text>
+<rect x="10" y="346" width="32" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="46" y="346" width="44" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="167" y="250" width="156" height="112" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="168" y="251" width="154" height="52" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<path d="M174 297 l49.92 -28.6 35.88 16.64 24.96 -10.92 L316 297Z" fill="#D2DDE4"/>
+<rect x="297" y="258" width="17" height="17" rx="9" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="177" y="322" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Urban Mobility</text>
+<text x="177" y="339" font-size="10.5" font-weight="400" fill="#536677" text-anchor="start">TSV  ·  791 KB</text>
+<rect x="177" y="346" width="32" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="213" y="346" width="44" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="334" y="250" width="156" height="112" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="335" y="251" width="154" height="52" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<path d="M341 297 l49.92 -28.6 35.88 16.64 24.96 -10.92 L483 297Z" fill="#D2DDE4"/>
+<rect x="464" y="258" width="17" height="17" rx="9" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="344" y="322" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Crop Yield Analysis</text>
+<text x="344" y="339" font-size="10.5" font-weight="400" fill="#536677" text-anchor="start">CSV  ·  655 KB</text>
+<rect x="344" y="346" width="32" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="380" y="346" width="44" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="0" y="377" font-size="11" font-weight="400" fill="#2F3E4E" text-anchor="start">Showing 1–6 of 12</text>
+<text x="485" y="377" font-size="13" font-weight="600" fill="#2F3E4E" text-anchor="end">‹     1      2     ›</text>
+</g>
+</g>
+</g>
+<g transform="translate(48 690)">
+<text x="0" y="10" font-size="22" font-weight="600" fill="#2F3E4E" text-anchor="start">03    Dataset detail</text>
+<text x="0" y="36" font-size="14" font-weight="400" fill="#536677" text-anchor="start">Inspect the file, edit its metadata or restore a previous version.</text>
+<g transform="translate(0 54)">
+<rect x="0" y="0" width="656" height="392" rx="12" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="1" y="1" width="126" height="390" rx="11" fill="#F5F7F9" stroke="none" stroke-width="1" />
+<text x="15" y="32" font-size="14" font-weight="600" fill="#2F3E4E" text-anchor="start">Data Library</text>
+<rect x="17" y="65" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="75" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Dashboard</text>
+<rect x="9" y="89" width="109" height="29" rx="5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="17" y="98" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="108" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Library</text>
+<rect x="17" y="131" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="141" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Upload</text>
+<rect x="17" y="164" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="174" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Collections</text>
+<rect x="17" y="197" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="207" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Search</text>
+<rect x="17" y="230" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="240" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Settings</text>
+<text x="16" y="331" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="start">Storage</text>
+<rect x="16" y="339" width="92" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="16" y="339" width="24" height="7" rx="3.5" fill="#536677" stroke="none" stroke-width="1" />
+<text x="16" y="372" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Sample User</text>
+<g transform="translate(146 0)">
+<text x="0" y="35" font-size="20" font-weight="600" fill="#2F3E4E" text-anchor="start">Alpine Lake Survey</text>
+<rect x="255" y="13" width="61" height="27" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<text x="285.5" y="30.58" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="middle">Delete</text>
+<rect x="323" y="13" width="55" height="27" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<text x="350.5" y="30.58" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="middle">Edit</text>
+<rect x="385" y="13" width="105" height="27" rx="6" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="437.5" y="30.58" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="middle">Download</text>
+<text x="0" y="74" font-size="15" font-weight="600" fill="#2F3E4E" text-anchor="start">Preview</text>
+<rect x="0" y="91" width="282" height="145" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="0" y="91" width="282" height="29" rx="4" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<text x="12" y="109.5" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Site ID</text>
+<text x="104" y="109.5" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Lake</text>
+<text x="197" y="109.5" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Temp. °C</text>
+<rect x="0" y="120" width="282" height="1" rx="0.5" fill="#C6D0D8" stroke="none" stroke-width="1" />
+<text x="12" y="138.5" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">ST-0101</text>
+<text x="104" y="138.5" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Pine</text>
+<text x="197" y="138.5" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">11.3</text>
+<rect x="0" y="149" width="282" height="1" rx="0.5" fill="#C6D0D8" stroke="none" stroke-width="1" />
+<text x="12" y="167.5" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">ST-0102</text>
+<text x="104" y="167.5" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">North</text>
+<text x="197" y="167.5" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">12.0</text>
+<rect x="0" y="178" width="282" height="1" rx="0.5" fill="#C6D0D8" stroke="none" stroke-width="1" />
+<text x="12" y="196.5" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">ST-0103</text>
+<text x="104" y="196.5" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Flint</text>
+<text x="197" y="196.5" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">12.7</text>
+<rect x="0" y="207" width="282" height="1" rx="0.5" fill="#C6D0D8" stroke="none" stroke-width="1" />
+<text x="12" y="225.5" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">ST-0104</text>
+<text x="104" y="225.5" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Aster</text>
+<text x="197" y="225.5" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">13.4</text>
+<rect x="295" y="57" width="195" height="180" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="307" y="79" font-size="15" font-weight="600" fill="#2F3E4E" text-anchor="start">Metadata</text>
+<text x="307" y="106" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">CSV   /   644 KB</text>
+<text x="307" y="130" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">Dec 20, 2026</text>
+<text x="307" y="154" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">Climate research</text>
+<text x="307" y="178" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">Water   ·   Climate</text>
+<rect x="307" y="197" width="155" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="307" y="212" width="112" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="0" y="267" font-size="15" font-weight="600" fill="#2F3E4E" text-anchor="start">Version history</text>
+<rect x="0" y="283" width="490" height="1" rx="0.5" fill="#C6D0D8" stroke="none" stroke-width="1" />
+<text x="0" y="305" font-size="13" font-weight="600" fill="#2F3E4E" text-anchor="start">Version 2</text>
+<text x="120" y="305" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">Edited metadata</text>
+<rect x="402" y="287" width="88" height="27" rx="6" fill="#F5F7F9" stroke="none" stroke-width="1" />
+<text x="446.0" y="304.58" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="middle">Current</text>
+<rect x="0" y="326" width="490" height="1" rx="0.5" fill="#C6D0D8" stroke="none" stroke-width="1" />
+<text x="0" y="348" font-size="13" font-weight="600" fill="#2F3E4E" text-anchor="start">Version 1</text>
+<text x="120" y="348" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">Uploaded file</text>
+<rect x="402" y="330" width="88" height="27" rx="6" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="446.0" y="347.58" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="middle">Restore</text>
+</g>
+</g>
+</g>
+<g transform="translate(736 690)">
+<text x="0" y="10" font-size="22" font-weight="600" fill="#2F3E4E" text-anchor="start">04    Upload</text>
+<text x="0" y="36" font-size="14" font-weight="400" fill="#536677" text-anchor="start">Choose files, add a collection and tags, then check each file’s progress.</text>
+<g transform="translate(0 54)">
+<rect x="0" y="0" width="656" height="392" rx="12" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="1" y="1" width="126" height="390" rx="11" fill="#F5F7F9" stroke="none" stroke-width="1" />
+<text x="15" y="32" font-size="14" font-weight="600" fill="#2F3E4E" text-anchor="start">Data Library</text>
+<rect x="17" y="65" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="75" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Dashboard</text>
+<rect x="17" y="98" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="108" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Library</text>
+<rect x="9" y="122" width="109" height="29" rx="5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="17" y="131" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="141" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Upload</text>
+<rect x="17" y="164" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="174" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Collections</text>
+<rect x="17" y="197" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="207" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Search</text>
+<rect x="17" y="230" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="240" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Settings</text>
+<text x="16" y="331" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="start">Storage</text>
+<rect x="16" y="339" width="92" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="16" y="339" width="24" height="7" rx="3.5" fill="#536677" stroke="none" stroke-width="1" />
+<text x="16" y="372" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Sample User</text>
+<g transform="translate(146 0)">
+<text x="0" y="35" font-size="20" font-weight="600" fill="#2F3E4E" text-anchor="start">Upload</text>
+<rect x="0" y="60" width="264" height="173" rx="10" fill="#F5F7F9" stroke="#536677" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="132" y="117" font-size="15" font-weight="600" fill="#2F3E4E" text-anchor="middle">Drag and drop files here</text>
+<text x="132" y="141" font-size="12" font-weight="400" fill="#536677" text-anchor="middle">Up to 20 MB each</text>
+<rect x="70" y="164" width="124" height="32" rx="6" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="132.0" y="184.08" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="middle">Choose files</text>
+<text x="0" y="262" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Collection</text>
+<rect x="0" y="271" width="264" height="30" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="11" y="291" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Climate research</text>
+<text x="0" y="322" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Tags</text>
+<rect x="0" y="331" width="264" height="30" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="11" y="351" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Water, Climate</text>
+<rect x="277" y="60" width="213" height="295" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="292" y="89" font-size="15" font-weight="600" fill="#2F3E4E" text-anchor="start">Files (3)</text>
+<text x="292" y="125" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">lake.csv</text>
+<text x="473" y="125" font-size="12" font-weight="400" fill="#536677" text-anchor="end">100%</text>
+<rect x="292" y="137" width="180" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="292" y="137" width="180.0" height="7" rx="3.5" fill="#536677" stroke="none" stroke-width="1" />
+<text x="292" y="182" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">glacier.json</text>
+<text x="473" y="182" font-size="12" font-weight="400" fill="#536677" text-anchor="end">65%</text>
+<rect x="292" y="194" width="180" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="292" y="194" width="117.0" height="7" rx="3.5" fill="#536677" stroke="none" stroke-width="1" />
+<text x="292" y="239" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">rain.csv</text>
+<text x="473" y="239" font-size="12" font-weight="400" fill="#536677" text-anchor="end">0%</text>
+<rect x="292" y="251" width="180" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="349" y="305" width="125" height="32" rx="6" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="411.5" y="325.08" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="middle">Upload files</text>
+</g>
+</g>
+</g>
+<g transform="translate(48 1180)">
+<text x="0" y="10" font-size="22" font-weight="600" fill="#2F3E4E" text-anchor="start">05    Collections</text>
+<text x="0" y="36" font-size="14" font-weight="400" fill="#536677" text-anchor="start">Open a folder to see its datasets or create a new group.</text>
+<g transform="translate(0 54)">
+<rect x="0" y="0" width="656" height="392" rx="12" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="1" y="1" width="126" height="390" rx="11" fill="#F5F7F9" stroke="none" stroke-width="1" />
+<text x="15" y="32" font-size="14" font-weight="600" fill="#2F3E4E" text-anchor="start">Data Library</text>
+<rect x="17" y="65" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="75" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Dashboard</text>
+<rect x="17" y="98" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="108" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Library</text>
+<rect x="17" y="131" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="141" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Upload</text>
+<rect x="9" y="155" width="109" height="29" rx="5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="17" y="164" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="174" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Collections</text>
+<rect x="17" y="197" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="207" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Search</text>
+<rect x="17" y="230" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="240" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Settings</text>
+<text x="16" y="331" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="start">Storage</text>
+<rect x="16" y="339" width="92" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="16" y="339" width="24" height="7" rx="3.5" fill="#536677" stroke="none" stroke-width="1" />
+<text x="16" y="372" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Sample User</text>
+<g transform="translate(146 0)">
+<text x="0" y="35" font-size="20" font-weight="600" fill="#2F3E4E" text-anchor="start">Collections</text>
+<rect x="368" y="13" width="122" height="27" rx="6" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="429.0" y="30.58" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="middle">New collection</text>
+<rect x="0" y="60" width="156" height="105" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="12" y="77" width="19" height="16" rx="4" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="12" y="81" width="42" height="25" rx="4" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="140" y="88" font-size="17" font-weight="600" fill="#536677" text-anchor="end">···</text>
+<text x="12" y="130" font-size="13" font-weight="600" fill="#2F3E4E" text-anchor="start">Climate research</text>
+<text x="12" y="150" font-size="12" font-weight="400" fill="#536677" text-anchor="start">3 datasets</text>
+<rect x="167" y="60" width="156" height="105" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="179" y="77" width="19" height="16" rx="4" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="179" y="81" width="42" height="25" rx="4" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="307" y="88" font-size="17" font-weight="600" fill="#536677" text-anchor="end">···</text>
+<text x="179" y="130" font-size="13" font-weight="600" fill="#2F3E4E" text-anchor="start">Biodiversity</text>
+<text x="179" y="150" font-size="12" font-weight="400" fill="#536677" text-anchor="start">4 datasets</text>
+<rect x="334" y="60" width="156" height="105" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="346" y="77" width="19" height="16" rx="4" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="346" y="81" width="42" height="25" rx="4" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="474" y="88" font-size="17" font-weight="600" fill="#536677" text-anchor="end">···</text>
+<text x="346" y="130" font-size="13" font-weight="600" fill="#2F3E4E" text-anchor="start">Marine studies</text>
+<text x="346" y="150" font-size="12" font-weight="400" fill="#536677" text-anchor="start">3 datasets</text>
+<rect x="0" y="175" width="156" height="105" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="12" y="192" width="19" height="16" rx="4" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="12" y="196" width="42" height="25" rx="4" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="140" y="203" font-size="17" font-weight="600" fill="#536677" text-anchor="end">···</text>
+<text x="12" y="245" font-size="13" font-weight="600" fill="#2F3E4E" text-anchor="start">Urban planning</text>
+<text x="12" y="265" font-size="12" font-weight="400" fill="#536677" text-anchor="start">2 datasets</text>
+<text x="0" y="319" font-size="15" font-weight="600" fill="#2F3E4E" text-anchor="start">Unfiled datasets</text>
+<text x="0" y="347" font-size="13" font-weight="400" fill="#536677" text-anchor="start">All datasets are organized into collections.</text>
+</g>
+</g>
+</g>
+<g transform="translate(736 1180)">
+<text x="0" y="10" font-size="22" font-weight="600" fill="#2F3E4E" text-anchor="start">06    Search</text>
+<text x="0" y="36" font-size="14" font-weight="400" fill="#536677" text-anchor="start">Search by name, type, tag or collection. Clear filters to start over.</text>
+<g transform="translate(0 54)">
+<rect x="0" y="0" width="656" height="392" rx="12" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="1" y="1" width="126" height="390" rx="11" fill="#F5F7F9" stroke="none" stroke-width="1" />
+<text x="15" y="32" font-size="14" font-weight="600" fill="#2F3E4E" text-anchor="start">Data Library</text>
+<rect x="17" y="65" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="75" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Dashboard</text>
+<rect x="17" y="98" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="108" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Library</text>
+<rect x="17" y="131" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="141" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Upload</text>
+<rect x="17" y="164" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="174" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Collections</text>
+<rect x="9" y="188" width="109" height="29" rx="5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="17" y="197" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="207" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Search</text>
+<rect x="17" y="230" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="240" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Settings</text>
+<text x="16" y="331" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="start">Storage</text>
+<rect x="16" y="339" width="92" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="16" y="339" width="24" height="7" rx="3.5" fill="#536677" stroke="none" stroke-width="1" />
+<text x="16" y="372" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Sample User</text>
+<g transform="translate(146 0)">
+<text x="0" y="35" font-size="20" font-weight="600" fill="#2F3E4E" text-anchor="start">Search</text>
+<rect x="0" y="56" width="238" height="30" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="12" y="76" font-size="12" font-weight="400" fill="#536677" text-anchor="start">Water</text>
+<rect x="246" y="56" width="64" height="30" rx="6" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="278.0" y="74.74" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="middle">Filters</text>
+<rect x="318" y="56" width="94" height="30" rx="6" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="365.0" y="74.74" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="middle">Newest first</text>
+<rect x="420" y="56" width="70" height="30" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<text x="455.0" y="74.74" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="middle">Grid / List</text>
+<rect x="0" y="99" width="64" height="27" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<text x="32.0" y="116.58" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="middle">CSV   ×</text>
+<text x="78" y="117" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Clear filters</text>
+<text x="0" y="156" font-size="15" font-weight="600" fill="#2F3E4E" text-anchor="start">3 results</text>
+<rect x="0" y="172" width="490" height="160" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="0" y="172" width="490" height="40" rx="4" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<text x="10" y="196.0" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Name</text>
+<text x="203" y="196.0" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Type</text>
+<text x="280" y="196.0" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Size</text>
+<text x="384" y="196.0" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Tags</text>
+<rect x="0" y="212" width="490" height="1" rx="0.5" fill="#C6D0D8" stroke="none" stroke-width="1" />
+<text x="10" y="236.0" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Alpine Lake Survey</text>
+<text x="203" y="236.0" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">CSV</text>
+<text x="280" y="236.0" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">644 KB</text>
+<text x="384" y="236.0" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Water</text>
+<rect x="0" y="252" width="490" height="1" rx="0.5" fill="#C6D0D8" stroke="none" stroke-width="1" />
+<text x="10" y="276.0" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Shoreline Monitoring</text>
+<text x="203" y="276.0" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">CSV</text>
+<text x="280" y="276.0" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">572.7 KB</text>
+<text x="384" y="276.0" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Water</text>
+<rect x="0" y="292" width="490" height="1" rx="0.5" fill="#C6D0D8" stroke="none" stroke-width="1" />
+<text x="10" y="316.0" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">River Basin Study</text>
+<text x="203" y="316.0" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">CSV</text>
+<text x="280" y="316.0" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">379.5 KB</text>
+<text x="384" y="316.0" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Water</text>
+</g>
+</g>
+</g>
+<g transform="translate(48 1670)">
+<text x="0" y="10" font-size="22" font-weight="600" fill="#2F3E4E" text-anchor="start">07    Settings</text>
+<text x="0" y="36" font-size="14" font-weight="400" fill="#536677" text-anchor="start">Edit a profile, try the viewer role or set a default layout.</text>
+<g transform="translate(0 54)">
+<rect x="0" y="0" width="656" height="392" rx="12" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="1" y="1" width="126" height="390" rx="11" fill="#F5F7F9" stroke="none" stroke-width="1" />
+<text x="15" y="32" font-size="14" font-weight="600" fill="#2F3E4E" text-anchor="start">Data Library</text>
+<rect x="17" y="65" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="75" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Dashboard</text>
+<rect x="17" y="98" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="108" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Library</text>
+<rect x="17" y="131" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="141" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Upload</text>
+<rect x="17" y="164" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="174" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Collections</text>
+<rect x="17" y="197" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="207" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Search</text>
+<rect x="9" y="221" width="109" height="29" rx="5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="17" y="230" width="11" height="11" rx="2" fill="none" stroke="#536677" stroke-width="1" />
+<text x="36" y="240" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Settings</text>
+<text x="16" y="331" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="start">Storage</text>
+<rect x="16" y="339" width="92" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="16" y="339" width="24" height="7" rx="3.5" fill="#536677" stroke="none" stroke-width="1" />
+<text x="16" y="372" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Sample User</text>
+<g transform="translate(146 0)">
+<text x="0" y="35" font-size="20" font-weight="600" fill="#2F3E4E" text-anchor="start">Settings</text>
+<text x="0" y="70" font-size="13" font-weight="600" fill="#2F3E4E" text-anchor="start">Profile</text>
+<text x="130" y="70" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">Permissions</text>
+<text x="260" y="70" font-size="13" font-weight="400" fill="#2F3E4E" text-anchor="start">Preferences</text>
+<rect x="0" y="78" width="470" height="1" rx="0.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="0" y="78" width="58" height="3" rx="1.5" fill="#536677" stroke="none" stroke-width="1" />
+<rect x="0" y="100" width="430" height="258" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="18" y="131" font-size="15" font-weight="600" fill="#2F3E4E" text-anchor="start">Profile</text>
+<text x="18" y="166" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Display name</text>
+<rect x="18" y="175" width="394" height="33" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="30" y="197" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">Sample User</text>
+<text x="18" y="232" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Email address</text>
+<rect x="18" y="241" width="394" height="33" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="30" y="263" font-size="12" font-weight="400" fill="#2F3E4E" text-anchor="start">name@example.com</text>
+<rect x="284" y="301" width="128" height="34" rx="6" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="348.0" y="322.08" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="middle">Save changes</text>
+</g>
+</g>
+</g>
+<g transform="translate(736 1670)">
+<text x="0" y="10" font-size="22" font-weight="600" fill="#2F3E4E" text-anchor="start">08    Mobile library</text>
+<text x="0" y="36" font-size="14" font-weight="400" fill="#536677" text-anchor="start">The sidebar becomes a menu. Cards stack under the search controls.</text>
+<g transform="translate(0 54)">
+<rect x="0" y="0" width="656" height="392" rx="12" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="20" y="14" width="210" height="364" rx="16" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="27" y="22" width="196" height="34" rx="8" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<rect x="37" y="33" width="15" height="2" rx="1.0" fill="#536677" stroke="none" stroke-width="1" />
+<rect x="37" y="38" width="15" height="2" rx="1.0" fill="#536677" stroke="none" stroke-width="1" />
+<rect x="37" y="43" width="15" height="2" rx="1.0" fill="#536677" stroke="none" stroke-width="1" />
+<text x="69" y="44" font-size="14" font-weight="600" fill="#2F3E4E" text-anchor="start">Data Library</text>
+<text x="35" y="85" font-size="17" font-weight="600" fill="#2F3E4E" text-anchor="start">Library</text>
+<rect x="127" y="65" width="90" height="26" rx="6" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="172.0" y="81.74" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="middle">Upload files</text>
+<text x="35" y="115" font-size="11" font-weight="600" fill="#2F3E4E" text-anchor="start">All datasets     Starred</text>
+<rect x="35" y="122" width="76" height="2" rx="1.0" fill="#536677" stroke="none" stroke-width="1" />
+<rect x="35" y="136" width="180" height="29" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<text x="43" y="155" font-size="11" font-weight="400" fill="#2F3E4E" text-anchor="start">Search datasets…</text>
+<rect x="35" y="173" width="49" height="24" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<text x="59.5" y="188.4" font-size="10" font-weight="600" fill="#2F3E4E" text-anchor="middle">Filters</text>
+<rect x="90" y="173" width="77" height="24" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<text x="128.5" y="188.4" font-size="10" font-weight="600" fill="#2F3E4E" text-anchor="middle">Sort</text>
+<rect x="173" y="173" width="42" height="24" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<text x="194.0" y="188.4" font-size="10" font-weight="600" fill="#2F3E4E" text-anchor="middle">View</text>
+<rect x="35" y="209" width="180" height="143" rx="7" fill="#FFFFFF" stroke="#C6D0D8" stroke-width="1" />
+<rect x="36" y="210" width="178" height="83" rx="6" fill="#E7EDF1" stroke="none" stroke-width="1" />
+<path d="M42 287 l57.6 -45.650000000000006 41.4 26.560000000000002 28.8 -17.43 L208 287Z" fill="#D2DDE4"/>
+<rect x="189" y="217" width="17" height="17" rx="9" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<text x="45" y="312" font-size="12" font-weight="600" fill="#2F3E4E" text-anchor="start">Alpine Lake Survey</text>
+<text x="45" y="329" font-size="10.5" font-weight="400" fill="#536677" text-anchor="start">CSV  ·  644 KB</text>
+<rect x="45" y="336" width="32" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<rect x="81" y="336" width="44" height="7" rx="3.5" fill="#D2DDE4" stroke="none" stroke-width="1" />
+<text x="268" y="64" font-size="17" font-weight="600" fill="#2F3E4E" text-anchor="start">Navigation</text>
+<text x="268" y="89" font-size="13.5" font-weight="400" fill="#536677" text-anchor="start">Open the menu to switch sections.</text>
+<text x="268" y="145" font-size="17" font-weight="600" fill="#2F3E4E" text-anchor="start">Browsing</text>
+<text x="268" y="170" font-size="13.5" font-weight="400" fill="#536677" text-anchor="start">Use two columns on a tablet and one on a phone.</text>
+<text x="268" y="226" font-size="17" font-weight="600" fill="#2F3E4E" text-anchor="start">Dataset details</text>
+<text x="268" y="251" font-size="13.5" font-weight="400" fill="#536677" text-anchor="start">Stack the preview, metadata and history.</text>
+<text x="268" y="307" font-size="17" font-weight="600" fill="#2F3E4E" text-anchor="start">Tables</text>
+<text x="268" y="332" font-size="13.5" font-weight="400" fill="#536677" text-anchor="start">Scroll wide previews horizontally.</text>
+</g>
+</g>
+</svg>

@@ -9,6 +9,13 @@ dependencies are needed.
 and anyone with the permission required by the [LICENSE](LICENSE). This
 README does not grant permission to use or distribute the software.
 
+## Preview the redesign
+
+To review the blue-and-sand interface, [download this branch](https://github.com/GotUrBack-Public/sandbox/archive/refs/heads/feature/data-management-library.zip),
+extract the ZIP, and open `prototype/index.html` in a browser. No Python setup
+is needed for the prototype. It uses fictional data and browser storage.
+See the [prototype guide, wireframes and component sheet](prototype/README.md).
+
 ## Requirements
 
 - Python 3.10 or newer, with pip and SQLite support (included in standard Python).
