@@ -6,5 +6,5 @@ for candidate in python3 python; do
     exec "$candidate" start.py "$@"
   fi
 done
-echo "[datalib] Python 3.10 oder neuer wird benoetigt: https://www.python.org/downloads/" >&2
+echo "[datalib] Python 3.10 or newer is required: https://www.python.org/downloads/" >&2
 exit 1

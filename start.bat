@@ -7,7 +7,7 @@ if %errorlevel%==0 (
 ) else (
   where python >nul 2>nul
   if errorlevel 1 (
-    echo [datalib] Python 3.10 oder neuer wird benoetigt: https://www.python.org/downloads/
+    echo [datalib] Python 3.10 or newer is required: https://www.python.org/downloads/
     pause
     exit /b 1
   )

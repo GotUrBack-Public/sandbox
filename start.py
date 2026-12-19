@@ -52,7 +52,7 @@ def needs_install(stamp: Path = STAMP, path: Path = REQUIREMENTS) -> bool:
 
 
 def create_environment() -> None:
-    say("Erster Start: richte eine eigene Python-Umgebung ein (.venv) ...")
+    say("First start: setting up a private Python environment (.venv) ...")
     try:
         venv.EnvBuilder(with_pip=True, clear=True).create(VENV_DIR)
     except Exception as error:  # venv/ensurepip missing on some Linux systems
@@ -60,16 +60,16 @@ def create_environment() -> None:
         if sys.platform.startswith("linux"):
             version = f"{sys.version_info[0]}.{sys.version_info[1]}"
             hint = (
-                "\nUnter Debian/Ubuntu fehlt dafuer meist ein Paket:\n"
+                "\nOn Debian/Ubuntu this usually means a package is missing:\n"
                 f"    sudo apt install python{version}-venv\n"
             )
         raise SystemExit(
-            f"Die Python-Umgebung konnte nicht erstellt werden: {error}{hint}"
+            f"Could not create the Python environment: {error}{hint}"
         ) from None
 
 
 def install_requirements(python: Path) -> None:
-    say("Lade benoetigte Pakete herunter (einmalig, ca. 10-60 Sekunden) ...")
+    say("Downloading required packages (one time only, about 10-60 seconds) ...")
     command = [
         str(python), "-m", "pip", "install",
         "--disable-pip-version-check", "--no-input", "--quiet",
@@ -78,12 +78,12 @@ def install_requirements(python: Path) -> None:
     result = subprocess.run(command, cwd=ROOT)
     if result.returncode != 0:
         raise SystemExit(
-            "\nDie Pakete konnten nicht installiert werden.\n"
-            "Pruefe die Internetverbindung. Hinter einem Firmen-Proxy die\n"
-            "Umgebungsvariablen HTTPS_PROXY/HTTP_PROXY setzen und erneut starten."
+            "\nThe packages could not be installed.\n"
+            "Check the internet connection. Behind a company proxy, set the\n"
+            "HTTPS_PROXY/HTTP_PROXY environment variables and start again."
         )
     STAMP.write_text(requirements_hash(), encoding="utf-8")
-    say("Pakete installiert.")
+    say("Packages installed.")
 
 
 def ensure_environment() -> Path:
@@ -98,8 +98,8 @@ def ensure_environment() -> Path:
 def main(argv: list[str] | None = None) -> int:
     if sys.version_info < MIN_PYTHON:
         found = ".".join(map(str, sys.version_info[:3]))
-        say(f"Python {MIN_PYTHON[0]}.{MIN_PYTHON[1]} oder neuer wird benoetigt "
-            f"(gefunden: {found}). Download: https://www.python.org/downloads/")
+        say(f"Python {MIN_PYTHON[0]}.{MIN_PYTHON[1]} or newer is required "
+            f"(found: {found}). Download: https://www.python.org/downloads/")
         return 1
     args = sys.argv[1:] if argv is None else argv
     python = ensure_environment()

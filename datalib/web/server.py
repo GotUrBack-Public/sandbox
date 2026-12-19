@@ -120,28 +120,28 @@ def print_banner(code: str, port: int, local_only: bool, data_dir: Path) -> None
     line = "=" * 64
     print()
     print(line)
-    print("  DATALIB - Datenverwaltung laeuft")
+    print("  DATALIB - data management is running")
     print(line)
     print()
-    print(f"  LOGIN-CODE:   {code}")
+    print(f"  LOGIN CODE:   {code}")
     print()
-    print(f"  Auf diesem Rechner:   http://localhost:{port}")
+    print(f"  On this computer:     http://localhost:{port}")
     if local_only:
-        print("  Netzwerkzugriff ist ausgeschaltet (--local).")
+        print("  Network access is turned off (--local).")
     else:
         addresses = network_addresses()
         if addresses:
-            print("  Fuer Kollegen im Netzwerk:")
+            print("  For colleagues on the network:")
             for address in addresses:
                 print(f"                        http://{address}:{port}")
         else:
-            print("  Keine Netzwerkadresse gefunden; Zugriff evtl. nur lokal.")
+            print("  No network address found; access may be local only.")
         print()
-        print("  Gib Kollegen die Adresse und den Login-Code. Wer nicht")
-        print("  verbinden kann: Firewall fuer Python bzw. diesen Port erlauben.")
+        print("  Give colleagues the address and the login code. If they")
+        print("  cannot connect, allow Python or this port in the firewall.")
     print()
-    print(f"  Daten:   {data_dir.resolve()}")
-    print("  Beenden: Strg+C (Ctrl+C) in diesem Fenster.")
+    print(f"  Data:    {data_dir.resolve()}")
+    print("  Stop:    press Ctrl+C in this window.")
     print(line)
     print(flush=True)
 
@@ -204,7 +204,7 @@ def main(argv: list[str] | None = None) -> None:
     finally:
         store.close()
         log.info("server stopped")
-        print("Datalib wurde beendet.")
+        print("Datalib has stopped.")
 
 
 if __name__ == "__main__":

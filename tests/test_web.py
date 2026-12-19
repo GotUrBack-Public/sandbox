@@ -108,26 +108,26 @@ class RecordApiTests(WebTestCase):
         return self.client.post(path, json=body, headers=HEADERS)
 
     def test_crud_cycle(self):
-        created = self.post("/api/record", {"collection": "Kunden", "id": "K1",
+        created = self.post("/api/record", {"collection": "customers", "id": "K1",
                                             "data": {"name": "Müller"}})
         self.assertEqual(created.status_code, 201)
         self.assertEqual(created.json()["updated_by"], "Ana")
-        self.assertEqual(self.post("/api/record", {"collection": "Kunden", "id": "K1",
+        self.assertEqual(self.post("/api/record", {"collection": "customers", "id": "K1",
                                                    "data": {}}).json()["error"], "duplicate")
         updated = self.client.put("/api/record", headers=HEADERS, json={
-            "collection": "Kunden", "id": "K1", "data": {"name": "Müller AG"}, "version": 1})
+            "collection": "customers", "id": "K1", "data": {"name": "Müller AG"}, "version": 1})
         self.assertEqual(updated.json()["version"], 2)
         stale = self.client.put("/api/record", headers=HEADERS, json={
-            "collection": "Kunden", "id": "K1", "data": {"name": "x"}, "version": 1})
+            "collection": "customers", "id": "K1", "data": {"name": "x"}, "version": 1})
         self.assertEqual(stale.status_code, 409)
         self.assertEqual(stale.json()["current"]["data"], {"name": "Müller AG"})
-        listing = self.client.get("/api/records", params={"collection": "Kunden"}).json()
+        listing = self.client.get("/api/records", params={"collection": "customers"}).json()
         self.assertEqual(listing["total"], 1)
         self.assertEqual(self.client.get("/api/collections").json()[0]["count"], 1)
-        deleted = self.client.delete("/api/record", params={"collection": "Kunden", "id": "K1"},
+        deleted = self.client.delete("/api/record", params={"collection": "customers", "id": "K1"},
                                      headers=HEADERS)
         self.assertEqual(deleted.status_code, 200)
-        missing = self.client.get("/api/record", params={"collection": "Kunden", "id": "K1"})
+        missing = self.client.get("/api/record", params={"collection": "customers", "id": "K1"})
         self.assertEqual(missing.status_code, 404)
         actions = [e["action"] for e in self.client.get("/api/activity").json()]
         self.assertEqual(actions[:4], ["delete", "update", "create", "login"])
