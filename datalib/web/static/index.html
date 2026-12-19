@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datalib – Datenverwaltung</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <!-- Login -------------------------------------------------------------- -->
+  <main id="login-view" class="login" hidden>
+    <form id="login-form" class="login-card" autocomplete="off" novalidate>
+      <div class="brand brand-large"><span class="brand-mark">D</span>Datalib</div>
+      <p class="muted">Gib deinen Namen und den Login-Code ein. Den Code siehst du im
+        Terminal des Rechners, auf dem Datalib gestartet wurde.</p>
+      <label>Dein Name
+        <input id="login-name" name="name" maxlength="60" required autocomplete="name">
+      </label>
+      <label>Login-Code
+        <input id="login-code" name="code" maxlength="40" required
+               placeholder="XXXX-XXXX" spellcheck="false" autocapitalize="characters">
+      </label>
+      <p id="login-error" class="form-error" role="alert" hidden></p>
+      <button type="submit" class="primary" id="login-submit">Anmelden</button>
+    </form>
+  </main>
+
+  <!-- Application -------------------------------------------------------- -->
+  <div id="app-view" class="app" hidden>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">D</span>Datalib</div>
+      <div class="topbar-right">
+        <span id="online" class="muted small" title="Gerade angemeldet"></span>
+        <button type="button" id="activity-button" class="ghost">Aktivität</button>
+        <span class="user-chip" id="user-name"></span>
+        <button type="button" id="logout-button" class="ghost">Abmelden</button>
+      </div>
+    </header>
+
+    <aside class="sidebar">
+      <div class="sidebar-head">
+        <h2>Sammlungen</h2>
+        <button type="button" id="new-collection-button" class="icon-button"
+                title="Neue Sammlung" aria-label="Neue Sammlung">+</button>
+      </div>
+      <input type="search" id="collection-filter" placeholder="Sammlung suchen …"
+             aria-label="Sammlungen filtern">
+      <ul id="collection-list" class="collection-list"></ul>
+      <p id="collection-empty" class="muted small" hidden>Noch keine Sammlungen. Lege mit
+        „+“ die erste an.</p>
+    </aside>
+
+    <main class="content">
+      <section id="welcome" class="welcome">
+        <h1>Willkommen</h1>
+        <p class="muted">Wähle links eine Sammlung aus oder lege eine neue an.</p>
+      </section>
+
+      <section id="collection-view" hidden>
+        <div class="content-head">
+          <div>
+            <h1 id="collection-title"></h1>
+            <p id="collection-meta" class="muted small"></p>
+          </div>
+          <div class="actions">
+            <button type="button" id="import-button">Importieren</button>
+            <button type="button" id="export-json">Export JSON</button>
+            <button type="button" id="export-csv">Export CSV</button>
+            <button type="button" id="new-record-button" class="primary">Neuer Datensatz</button>
+          </div>
+        </div>
+        <div class="toolbar">
+          <input type="search" id="record-search" placeholder="In dieser Sammlung suchen …"
+                 aria-label="Datensätze durchsuchen">
+        </div>
+        <div class="table-wrap">
+          <table class="records">
+            <thead id="records-head"></thead>
+            <tbody id="records-body"></tbody>
+          </table>
+          <p id="records-empty" class="empty" hidden></p>
+        </div>
+        <nav class="pager" aria-label="Seiten">
+          <button type="button" id="page-prev">‹ Zurück</button>
+          <span id="page-info" class="muted small"></span>
+          <button type="button" id="page-next">Weiter ›</button>
+        </nav>
+      </section>
+    </main>
+  </div>
+
+  <!-- Record editor ------------------------------------------------------ -->
+  <dialog id="record-dialog" class="dialog-wide">
+    <form id="record-form" method="dialog" novalidate>
+      <h2 id="record-dialog-title">Datensatz</h2>
+      <div class="grid-2">
+        <label>Sammlung
+          <input id="record-collection" maxlength="200" required>
+        </label>
+        <label>ID
+          <input id="record-id" maxlength="200" required>
+        </label>
+      </div>
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" id="tab-fields" aria-selected="true">Felder</button>
+        <button type="button" role="tab" id="tab-json" aria-selected="false">JSON</button>
+      </div>
+      <div id="fields-panel">
+        <div class="field-row field-head">
+          <span>Feldname</span><span>Typ</span><span>Wert</span><span></span>
+        </div>
+        <div id="field-rows"></div>
+        <button type="button" id="add-field" class="ghost">+ Feld hinzufügen</button>
+      </div>
+      <div id="json-panel" hidden>
+        <textarea id="record-json" rows="14" spellcheck="false"
+                  aria-label="Daten als JSON"></textarea>
+      </div>
+      <p id="record-meta" class="muted small"></p>
+      <p id="record-error" class="form-error" role="alert" hidden></p>
+      <div class="dialog-actions">
+        <button type="button" data-close>Abbrechen</button>
+        <button type="submit" class="primary" id="record-save">Speichern</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Confirmation ------------------------------------------------------- -->
+  <dialog id="confirm-dialog">
+    <form method="dialog">
+      <h2 id="confirm-title">Bist du sicher?</h2>
+      <p id="confirm-text"></p>
+      <div class="dialog-actions">
+        <button value="cancel">Abbrechen</button>
+        <button value="ok" class="danger" id="confirm-ok">Löschen</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Import ------------------------------------------------------------- -->
+  <dialog id="import-dialog">
+    <form id="import-form" method="dialog" novalidate>
+      <h2>Importieren</h2>
+      <p class="muted small">JSON: Liste aus <code>{"id": …, "data": {…}}</code> (wie der
+        Export) oder ein Objekt <code>{"ID": {…}}</code>. CSV: erste Spalte <code>id</code>,
+        weitere Spalten sind Felder.</p>
+      <label>Datei
+        <input type="file" id="import-file" accept=".json,.csv,application/json,text/csv" required>
+      </label>
+      <label>Wenn eine ID schon existiert
+        <select id="import-mode">
+          <option value="skip">Bestehenden Datensatz behalten</option>
+          <option value="overwrite">Mit Datei überschreiben</option>
+          <option value="fail">Import abbrechen</option>
+        </select>
+      </label>
+      <p id="import-error" class="form-error" role="alert" hidden></p>
+      <div class="dialog-actions">
+        <button type="button" data-close>Abbrechen</button>
+        <button type="submit" class="primary">Importieren</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Activity ----------------------------------------------------------- -->
+  <dialog id="activity-dialog" class="dialog-wide">
+    <form method="dialog">
+      <h2>Aktivität</h2>
+      <div class="table-wrap activity-wrap">
+        <table class="records">
+          <thead><tr><th>Zeit</th><th>Person</th><th>Aktion</th><th>Sammlung</th><th>ID</th></tr></thead>
+          <tbody id="activity-body"></tbody>
+        </table>
+      </div>
+      <div class="dialog-actions">
+        <button value="close">Schließen</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+</body>
+</html>

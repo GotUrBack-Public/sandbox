@@ -26,6 +26,25 @@ with DataStore("my_records.db") as db:
     db.delete("students", "001")
 ```
 
+## Extended API (used by the web interface)
+
+All original methods behave as before. `update` now also returns the new
+version number. A single `DataStore` can be shared between threads.
+
+| Method | Behavior |
+| --- | --- |
+| `create(..., actor=None)` | As before; stores who created the record. |
+| `update(..., expected_version=None, actor=None)` | As before; with `expected_version` raises `ConflictError` if someone changed the record in the meantime. Returns the new version. |
+| `get_record(collection, id)` | Data plus `version`, `created_at`, `updated_at`, `updated_by`, or `None`. |
+| `list_collections()` | Every collection with record count and last change. |
+| `query_records(collection, search=None, limit=100, offset=0)` | One page of records with metadata and the total number of matches. The search is case-insensitive for ASCII letters and matches IDs and content. |
+| `import_records(collection, pairs, mode="skip")` | Imports `(id, data)` pairs in one transaction; `mode` is `skip`, `overwrite` or `fail`. Nothing is written if any record is invalid. |
+| `log_activity(...)` / `list_activity(limit)` | Activity log, newest first. |
+| `backup(path)` | Consistent copy of the database. |
+
+Existing database files are upgraded automatically when opened; the stored
+records are not changed.
+
 ## Tests
 
 Run from the repository root:
@@ -47,4 +66,4 @@ python -m unittest discover -s tests -v
 
 ## Scope
 
-A small local library, not a cloud database, server, authentication system, or production multi-user service. Do not commit database files containing personal information.
+The library itself is a small local store. For use by several people at once, start the web interface (see README.md), which adds a login code, versions against conflicting edits, an activity log and automatic backups. Do not commit database files containing personal information.
